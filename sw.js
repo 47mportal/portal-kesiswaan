@@ -1,5 +1,5 @@
 // Minimal PWA Service Worker — Strict Network-Only for APIs & Google Media
-const SW_VERSION = 'pk-pwa-v1';
+const SW_VERSION = 'pk-pwa-v2';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(self.skipWaiting());
