@@ -4,6 +4,10 @@
   <meta charset="UTF-8">
   <title>Portal Kesiswaan - MAN 2 Kota Makassar</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+  <meta name="theme-color" content="#C6D7D5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0D2E2C" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -256,8 +260,8 @@
     }
 
   </style>
-  <script type="module" crossorigin src="./assets/index-sLy8sye4.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BNNi4ZT8.css">
+  <script type="module" crossorigin src="./assets/index-BSv7ZN5M.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dt3R5CiX.css">
 </head>
 <body class="p-3 sm:p-5 lg:p-6 flex flex-col items-center">
 
@@ -295,7 +299,7 @@
             </svg>
           </div>
         </div>
-        <h1 class="text-[10.5px] min-[400px]:text-xs sm:text-lg font-extrabold text-[#072b28] dark:text-white tracking-tight leading-none truncate">
+        <h1 class="text-[11px] sm:text-lg font-extrabold text-[#072b28] dark:text-white tracking-tight leading-tight">
           PORTAL KESISWAAN
         </h1>
       </div>
@@ -380,14 +384,14 @@
     <!-- 2. HERO BANNER 3-MODE: PARTIKEL, JAM 3D SHOLAT & FOTO -->
     <!-- ===================================================== -->
     <div id="home-hero-card" class="p-1.5 sm:p-2 rounded-[26px] sm:rounded-[30px] bg-white/25 dark:bg-white/5  border border-white/55 dark:border-white/15 shadow-[0_22px_48px_-12px_rgba(0,51,50,0.32)]">
-      <div id="hero-banner-stage" class="relative w-full h-[230px] sm:h-[300px] md:h-[330px] overflow-hidden rounded-[20px] sm:rounded-[24px] bg-gradient-to-b from-[#031514] via-[#05201E] to-[#072C29] select-none transition-[height,min-height] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]">
+      <div id="hero-banner-stage" class="relative w-full min-h-[210px] h-[220px] sm:h-[310px] md:h-[330px] overflow-hidden rounded-[20px] sm:rounded-[24px] bg-gradient-to-b from-[#031514] via-[#05201E] to-[#072C29] select-none transition-[height,min-height] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]">
         <!-- Ambient Radial Glow Halus -->
         <div class="absolute inset-0 pointer-events-none z-0 bg-[radial-gradient(ellipse_75%_65%_at_50%_45%,rgba(20,184,166,0.16)_0%,rgba(6,46,43,0.08)_55%,transparent_100%)]"></div>
 
         <!-- TAMPILAN 1: UTAMA (KANVAS PARTIKEL -> TIPOGRAFI 3D) -->
         <canvas id="hero-particle-canvas" class="hero-layer hero-layer-active absolute inset-0 z-[1] w-full h-full block cursor-pointer" title="Klik untuk memutar ulang animasi partikel"></canvas>
         <!-- LAYER TIPOGRAFI 3D SOLID (TRANSFORMASI SUPER SMOOTH DARI PARTIKEL) -->
-        <div id="hero-solid-typo-layer" class="typo-hidden absolute inset-0 z-[5] overflow-hidden">
+        <div id="hero-solid-typo-layer" class="typo-hidden absolute inset-0 z-[5] overflow-hidden pt-12 pb-12 sm:pt-0 sm:pb-0">
           <div id="hero-typo-main-text" class="hero-typo-main-3d"><span id="hero-typo-main-word" class="relative inline-block">KESISWAAN<span class="hero-shiny-text" aria-hidden="true">KESISWAAN</span></span></div>
           <div id="hero-typo-sub-text" class="hero-typo-sub-3d">MAN 2 KOTA MAKASSAR</div>
         </div>
@@ -447,14 +451,14 @@
         </div>
 
         <!-- SUDUT KIRI ATAS: 3 Pintasan Web Kotak Squircle Logo Saja + Tooltip Halus + Tombol Edit Super Admin -->
-        <div class="absolute top-3 left-3 sm:top-4 sm:left-4 z-20 flex items-center gap-1.5 sm:gap-2">
+        <div class="absolute top-2.5 left-2.5 sm:top-4 sm:left-4 z-20 flex items-center gap-1.5 sm:gap-2">
 
           <!-- 1. WEB M2M -->
           <div class="relative group">
             <a id="hero-portal-link-m2m" data-magnetic="1" href="https://man2kotamakassar.sch.id/" target="_blank" rel="noopener noreferrer"
                aria-label="Website Resmi MAN 2 Kota Makassar"
-               class="w-8 h-8 sm:w-9 sm:h-9 p-0 rounded-xl bg-black/40 hover:bg-black/60  border border-white/25 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-300 shadow-md hover:scale-105 active:scale-95 overflow-hidden">
-              <svg id="hero-portal-svg-m2m" class="w-5 h-5 sm:w-6 sm:h-6 shrink-0 object-contain drop-shadow-xs" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+               class="w-7 h-7 sm:w-9 sm:h-9 p-0 rounded-lg sm:rounded-xl bg-black/40 hover:bg-black/60 border border-white/25 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-300 shadow-md hover:scale-105 active:scale-95 overflow-hidden">
+              <svg id="hero-portal-svg-m2m" class="w-[18px] h-[18px] sm:w-6 sm:h-6 shrink-0 object-contain drop-shadow-xs" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <defs>
                   <linearGradient id="m2mGold" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
                     <stop offset="0%" stop-color="#FFF099"/><stop offset="50%" stop-color="#D4AF37"/><stop offset="100%" stop-color="#8A640F"/>
@@ -492,8 +496,8 @@
           <div class="relative group">
             <a id="hero-portal-link-lms" data-magnetic="1" href="https://lms.man2kotamakassar.sch.id/login" target="_blank" rel="noopener noreferrer"
                aria-label="LMS MAN 2 Kota Makassar"
-               class="w-8 h-8 sm:w-9 sm:h-9 p-0 rounded-xl bg-black/40 hover:bg-black/60  border border-white/25 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-300 shadow-md hover:scale-105 active:scale-95 overflow-hidden">
-              <svg id="hero-portal-svg-lms" class="w-5 h-5 sm:w-6 sm:h-6 shrink-0 object-contain drop-shadow-xs" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+               class="w-7 h-7 sm:w-9 sm:h-9 p-0 rounded-lg sm:rounded-xl bg-black/40 hover:bg-black/60 border border-white/25 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-300 shadow-md hover:scale-105 active:scale-95 overflow-hidden">
+              <svg id="hero-portal-svg-lms" class="w-[18px] h-[18px] sm:w-6 sm:h-6 shrink-0 object-contain drop-shadow-xs" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="32" cy="34" r="26" fill="#E8F5E9" stroke="#2ECC40" stroke-width="3.5"/>
                 <circle cx="32" cy="34" r="22.5" stroke="#1B5E20" stroke-width="1.2"/>
                 <rect x="14" y="16" width="36" height="26" rx="3" fill="#263238" stroke="#90A4AE" stroke-width="1.2"/>
@@ -526,8 +530,8 @@
           <div class="relative group">
             <a id="hero-portal-link-sipakarmadu" data-magnetic="1" href="https://sipakarmadu.man2kotamakassar.sch.id/" target="_blank" rel="noopener noreferrer"
                aria-label="Sipakarmadu MAN 2 Kota Makassar"
-               class="w-8 h-8 sm:w-9 sm:h-9 p-0 rounded-xl bg-black/40 hover:bg-black/60  border border-white/25 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-300 shadow-md hover:scale-105 active:scale-95 overflow-hidden">
-              <svg id="hero-portal-svg-sipakarmadu" class="w-5 h-5 sm:w-6 sm:h-6 shrink-0 object-contain drop-shadow-xs" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+               class="w-7 h-7 sm:w-9 sm:h-9 p-0 rounded-lg sm:rounded-xl bg-black/40 hover:bg-black/60 border border-white/25 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-300 shadow-md hover:scale-105 active:scale-95 overflow-hidden">
+              <svg id="hero-portal-svg-sipakarmadu" class="w-[18px] h-[18px] sm:w-6 sm:h-6 shrink-0 object-contain drop-shadow-xs" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <defs>
                   <radialGradient id="spBg" cx="50%" cy="55%" r="50%">
                     <stop offset="0%" stop-color="#1E8238"/><stop offset="70%" stop-color="#064E22"/><stop offset="100%" stop-color="#022B11"/>
@@ -560,7 +564,7 @@
           <!-- 4. TOMBOL EDIT KHUSUS SUPER ADMIN -->
           <div id="btn-hero-edit-branding" class="hidden relative group">
             <button type="button" data-magnetic="1" onclick="openBrandingLogosModal()" aria-label="Ubah Logo & Tautan Web Resmi"
-                    class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-amber-500/25 hover:bg-amber-500/80 text-amber-100 hover:text-white  border border-amber-300/45 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-300 shadow-md hover:scale-105 active:scale-95 cursor-pointer text-sm font-black">
+                    class="w-7 h-7 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl bg-amber-500/25 hover:bg-amber-500/80 text-amber-100 hover:text-white border border-amber-300/45 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-300 shadow-md hover:scale-105 active:scale-95 cursor-pointer text-xs sm:text-sm font-black">
               ✎
             </button>
             <div class="pointer-events-none opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 translate-y-1 group-hover:translate-y-0 transition-[transform,opacity,background-color,border-color] duration-200 absolute left-0 top-full mt-2 px-2.5 py-1 rounded-lg bg-[#002221]/92  border border-white/25 text-white text-[10px] sm:text-[11px] font-bold whitespace-nowrap shadow-lg z-40">
@@ -571,13 +575,13 @@
         </div>
 
         <!-- SUDUT KANAN BAWAH: KONTROL 3 MODE HERO (1 KOLOM KOTAK MELENGKUNG + GARIS PEMISAH |) -->
-        <div class="absolute bottom-3.5 right-3.5 sm:bottom-5 sm:right-5 z-20">
-          <div class="rounded-xl bg-white/10 border border-white/22 backdrop-blur-md shadow-[0_6px_18px_-6px_rgba(0,0,0,0.35),inset_0_1px_0_rgba(255,255,255,0.28)] inline-flex items-center p-1" role="tablist" aria-label="Mode Tampilan Hero Banner">
+        <div class="absolute bottom-2.5 right-2.5 sm:bottom-5 sm:right-5 z-20">
+          <div class="rounded-lg sm:rounded-xl bg-white/10 border border-white/22 backdrop-blur-md shadow-[0_6px_18px_-6px_rgba(0,0,0,0.35),inset_0_1px_0_rgba(255,255,255,0.28)] inline-flex items-center p-0.5 sm:p-1" role="tablist" aria-label="Mode Tampilan Hero Banner">
             <!-- Mode 1: Tampilan Utama -->
             <div class="relative group/hm">
               <button type="button" data-magnetic="1" id="btn-hero-mode-particle" onclick="setHeroBannerMode('particle')" aria-label="Tampilan Utama"
-                      class="w-8 h-8 rounded-lg flex items-center justify-center transition-[background-color,color,box-shadow,transform] duration-200 cursor-pointer bg-white/20 text-emerald-300 shadow-inner">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      class="w-7 h-6 sm:w-8 sm:h-8 rounded-md sm:rounded-lg flex items-center justify-center transition-[background-color,color,box-shadow,transform] duration-200 cursor-pointer bg-white/20 text-emerald-300 shadow-inner">
+                <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
                 </svg>
               </button>
@@ -586,13 +590,13 @@
               </div>
             </div>
 
-            <span class="w-px h-4 bg-white/22 mx-0.5 shrink-0" aria-hidden="true"></span>
+            <span class="w-px h-3 sm:h-4 bg-white/22 mx-0.5 shrink-0" aria-hidden="true"></span>
 
             <!-- Mode 2: Jam & Kalender Mingguan -->
             <div class="relative group/hm">
               <button type="button" data-magnetic="1" id="btn-hero-mode-clock" onclick="setHeroBannerMode('clock')" aria-label="Jam &amp; Kalender Mingguan"
-                      class="w-8 h-8 rounded-lg flex items-center justify-center transition-[background-color,color,box-shadow,transform] duration-200 cursor-pointer text-white/65 hover:text-white hover:bg-white/10">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      class="w-7 h-6 sm:w-8 sm:h-8 rounded-md sm:rounded-lg flex items-center justify-center transition-[background-color,color,box-shadow,transform] duration-200 cursor-pointer text-white/65 hover:text-white hover:bg-white/10">
+                <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <circle cx="12" cy="12" r="10" />
                   <polyline stroke-linecap="round" stroke-linejoin="round" points="12 6 12 12 16 14" />
                 </svg>
@@ -602,13 +606,13 @@
               </div>
             </div>
 
-            <span class="w-px h-4 bg-white/22 mx-0.5 shrink-0" aria-hidden="true"></span>
+            <span class="w-px h-3 sm:h-4 bg-white/22 mx-0.5 shrink-0" aria-hidden="true"></span>
 
             <!-- Mode 3: Foto Utama -->
             <div class="relative group/hm">
               <button type="button" data-magnetic="1" id="btn-hero-mode-gallery" onclick="setHeroBannerMode('gallery')" aria-label="Foto Utama"
-                      class="w-8 h-8 rounded-lg flex items-center justify-center transition-[background-color,color,box-shadow,transform] duration-200 cursor-pointer text-white/65 hover:text-white hover:bg-white/10">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      class="w-7 h-6 sm:w-8 sm:h-8 rounded-md sm:rounded-lg flex items-center justify-center transition-[background-color,color,box-shadow,transform] duration-200 cursor-pointer text-white/65 hover:text-white hover:bg-white/10">
+                <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
                   <circle cx="9" cy="9" r="2" />
                   <path stroke-linecap="round" stroke-linejoin="round" d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
@@ -629,59 +633,59 @@
     <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
       
       <!-- Menu 1: Tentang Kesiswaan -->
-      <button type="button" id="home-bento-tentang" onclick="openModal('modal-tentang')" class="bento-compact-card liquid-glare-card px-3.5 py-2.5 sm:px-4 sm:py-3 text-left flex items-center justify-between gap-2.5 cursor-pointer group">
+      <button type="button" id="home-bento-tentang" onclick="openModal('modal-tentang')" class="bento-compact-card liquid-glare-card p-3 sm:px-4 sm:py-3 rounded-[18px] sm:rounded-2xl text-left flex items-center justify-between gap-2.5 cursor-pointer group active:scale-[0.97]">
         <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
           <div class="bento-icon w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#003332]/15 dark:bg-[#BDCDCF]/15 text-[#003332] dark:text-[#BDCDCF] border border-white/50 flex items-center justify-center text-base sm:text-lg shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">
             🏛️
           </div>
           <div class="min-w-0">
-            <h2 class="bento-title font-extrabold text-xs sm:text-sm text-[#002625] dark:text-white tracking-tight truncate transition-colors">Tentang Kesiswaan</h2>
-            <p class="bento-sub text-[10px] font-medium text-[#003332]/75 dark:text-slate-300 truncate transition-colors">Visi misi, struktur & proker</p>
+            <h2 class="bento-title font-extrabold text-[12.5px] sm:text-sm text-[#002625] dark:text-white tracking-tight leading-tight transition-colors">Tentang Kesiswaan</h2>
+            <p class="bento-sub text-[10px] leading-tight line-clamp-1 font-medium text-[#003332]/75 dark:text-slate-300 transition-colors">Visi misi, struktur & proker</p>
           </div>
         </div>
-        <span class="bento-arrow w-6 h-6 rounded-full bg-white/40 dark:bg-white/10 text-[#003332] dark:text-[#BDCDCF] flex items-center justify-center text-[10px] font-black shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">↗</span>
+        <span class="hidden sm:flex bento-arrow w-6 h-6 rounded-full bg-white/40 dark:bg-white/10 text-[#003332] dark:text-[#BDCDCF] items-center justify-center text-[10px] font-black shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">↗</span>
       </button>
 
       <!-- Menu 2: Timeline Kesiswaan -->
-      <button type="button" id="home-bento-timeline" onclick="openModal('modal-timeline')" class="bento-compact-card liquid-glare-card px-3.5 py-2.5 sm:px-4 sm:py-3 text-left flex items-center justify-between gap-2.5 cursor-pointer group">
+      <button type="button" id="home-bento-timeline" onclick="openModal('modal-timeline')" class="bento-compact-card liquid-glare-card p-3 sm:px-4 sm:py-3 rounded-[18px] sm:rounded-2xl text-left flex items-center justify-between gap-2.5 cursor-pointer group active:scale-[0.97]">
         <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
           <div class="bento-icon w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#003332]/15 dark:bg-[#BDCDCF]/15 text-[#003332] dark:text-[#BDCDCF] border border-white/50 flex items-center justify-center text-base sm:text-lg shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">
             📅
           </div>
           <div class="min-w-0">
-            <h2 class="bento-title font-extrabold text-xs sm:text-sm text-[#002625] dark:text-white tracking-tight truncate transition-colors">Timeline Kesiswaan</h2>
-            <p class="bento-sub text-[10px] font-medium text-[#003332]/75 dark:text-slate-300 truncate transition-colors">Kalender & dokumentasi</p>
+            <h2 class="bento-title font-extrabold text-[12.5px] sm:text-sm text-[#002625] dark:text-white tracking-tight leading-tight transition-colors">Timeline Kesiswaan</h2>
+            <p class="bento-sub text-[10px] leading-tight line-clamp-1 font-medium text-[#003332]/75 dark:text-slate-300 transition-colors">Kalender & dokumentasi</p>
           </div>
         </div>
-        <span class="bento-arrow w-6 h-6 rounded-full bg-white/40 dark:bg-white/10 text-[#003332] dark:text-[#BDCDCF] flex items-center justify-center text-[10px] font-black shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">↗</span>
+        <span class="hidden sm:flex bento-arrow w-6 h-6 rounded-full bg-white/40 dark:bg-white/10 text-[#003332] dark:text-[#BDCDCF] items-center justify-center text-[10px] font-black shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">↗</span>
       </button>
 
       <!-- Menu 3: Organisasi dan Ekskul -->
-      <button type="button" id="home-bento-organisasi" onclick="openModal('modal-organisasi')" class="bento-compact-card liquid-glare-card px-3.5 py-2.5 sm:px-4 sm:py-3 text-left flex items-center justify-between gap-2.5 cursor-pointer group">
+      <button type="button" id="home-bento-organisasi" onclick="openModal('modal-organisasi')" class="bento-compact-card liquid-glare-card p-3 sm:px-4 sm:py-3 rounded-[18px] sm:rounded-2xl text-left flex items-center justify-between gap-2.5 cursor-pointer group active:scale-[0.97]">
         <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
           <div class="bento-icon w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#003332]/15 dark:bg-[#BDCDCF]/15 text-[#003332] dark:text-[#BDCDCF] border border-white/50 flex items-center justify-center text-base sm:text-lg shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">
             🎖️
           </div>
           <div class="min-w-0">
-            <h2 class="bento-title font-extrabold text-xs sm:text-sm text-[#002625] dark:text-white tracking-tight truncate transition-colors">Organisasi & Ekskul</h2>
-            <p class="bento-sub text-[10px] font-medium text-[#003332]/75 dark:text-slate-300 truncate transition-colors">OSIM, MPK, prestasi & LPJ</p>
+            <h2 class="bento-title font-extrabold text-[12.5px] sm:text-sm text-[#002625] dark:text-white tracking-tight leading-tight transition-colors">Organisasi & Ekskul</h2>
+            <p class="bento-sub text-[10px] leading-tight line-clamp-1 font-medium text-[#003332]/75 dark:text-slate-300 transition-colors">OSIM, MPK, prestasi & LPJ</p>
           </div>
         </div>
-        <span class="bento-arrow w-6 h-6 rounded-full bg-white/40 dark:bg-white/10 text-[#003332] dark:text-[#BDCDCF] flex items-center justify-center text-[10px] font-black shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">↗</span>
+        <span class="hidden sm:flex bento-arrow w-6 h-6 rounded-full bg-white/40 dark:bg-white/10 text-[#003332] dark:text-[#BDCDCF] items-center justify-center text-[10px] font-black shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">↗</span>
       </button>
 
       <!-- Menu 4: Tim Karakter -->
-      <button type="button" id="home-bento-karakter" onclick="openModal('modal-karakter')" class="bento-compact-card liquid-glare-card px-3.5 py-2.5 sm:px-4 sm:py-3 text-left flex items-center justify-between gap-2.5 cursor-pointer group">
+      <button type="button" id="home-bento-karakter" onclick="openModal('modal-karakter')" class="bento-compact-card liquid-glare-card p-3 sm:px-4 sm:py-3 rounded-[18px] sm:rounded-2xl text-left flex items-center justify-between gap-2.5 cursor-pointer group active:scale-[0.97]">
         <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
           <div class="bento-icon w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#003332]/15 dark:bg-[#BDCDCF]/15 text-[#003332] dark:text-[#BDCDCF] border border-white/50 flex items-center justify-center text-base sm:text-lg shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">
             🛡️
           </div>
           <div class="min-w-0">
-            <h2 class="bento-title font-extrabold text-xs sm:text-sm text-[#002625] dark:text-white tracking-tight truncate transition-colors">Tim Karakter</h2>
-            <p class="bento-sub text-[10px] font-medium text-[#003332]/75 dark:text-slate-300 truncate transition-colors">Tim Penegak Karakter (TPK)</p>
+            <h2 class="bento-title font-extrabold text-[12.5px] sm:text-sm text-[#002625] dark:text-white tracking-tight leading-tight transition-colors">Tim Karakter</h2>
+            <p class="bento-sub text-[10px] leading-tight line-clamp-1 font-medium text-[#003332]/75 dark:text-slate-300 transition-colors">Tim Penegak Karakter (TPK)</p>
           </div>
         </div>
-        <span class="bento-arrow w-6 h-6 rounded-full bg-white/40 dark:bg-white/10 text-[#003332] dark:text-[#BDCDCF] flex items-center justify-center text-[10px] font-black shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">↗</span>
+        <span class="hidden sm:flex bento-arrow w-6 h-6 rounded-full bg-white/40 dark:bg-white/10 text-[#003332] dark:text-[#BDCDCF] items-center justify-center text-[10px] font-black shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">↗</span>
       </button>
 
     </div>
@@ -715,9 +719,9 @@
       </svg>
 
       <!-- Header Panel Piket (Wadah Hero-Tone rounded-xl + 3 Tombol Ikon Aksi) -->
-      <div class="flex flex-wrap items-center justify-between border-b border-white/35 dark:border-white/10 pb-3 gap-3">
+      <div class="flex flex-wrap items-center justify-between border-b border-white/35 dark:border-white/10 pb-3 gap-2.5 sm:gap-3">
         <div onclick="bukaModalJadwalPiketSepekan()"
-             class="hero-tone-header-badge rounded-xl px-3.5 py-2 inline-flex items-center gap-2.5 w-fit max-w-full cursor-pointer group transition-transform duration-200 hover:scale-[1.01] active:scale-[0.99]">
+             class="hero-tone-header-badge rounded-xl px-3 py-2 sm:px-3.5 sm:py-2 inline-flex items-center gap-2 sm:gap-2.5 w-fit max-w-full cursor-pointer group transition-transform duration-200 hover:scale-[1.01] active:scale-[0.99]">
           <span class="bg-white/10 p-1.5 rounded-lg text-emerald-300 flex items-center justify-center shrink-0">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M8 2v4M16 2v4" />
@@ -725,7 +729,7 @@
               <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M9 16l2 2 4-4" />
             </svg>
           </span>
-          <h3 class="text-sm sm:text-base font-extrabold tracking-wide uppercase text-white leading-tight truncate">
+          <h3 class="text-[11.5px] sm:text-sm md:text-base font-extrabold tracking-wide uppercase text-white leading-snug whitespace-normal">
             MONITORING &amp; PRESENSI PIKET HARIAN
           </h3>
         </div>
@@ -735,7 +739,7 @@
           <!-- 1. Ikon Lihat Jadwal Piket Sepekan (Senin–Jumat) -->
           <div class="relative group/btn">
             <button type="button" onclick="bukaModalJadwalPiketSepekan()" aria-label="Lihat Jadwal Piket Guru (Senin – Jumat)"
-                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-white/45 hover:bg-[#003332] dark:bg-white/10 dark:hover:bg-[#003332] text-[#002423] dark:text-[#BDCDCF] hover:text-white border border-white/60 dark:border-white/15 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-200 hover:scale-105 active:scale-95 cursor-pointer shadow-2xs">
+                    class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-white/45 hover:bg-[#003332] dark:bg-white/10 dark:hover:bg-[#003332] text-[#002423] dark:text-[#BDCDCF] hover:text-white border border-white/60 dark:border-white/15 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-200 hover:scale-105 active:scale-95 cursor-pointer shadow-2xs">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                 <rect x="3" y="4" width="18" height="18" rx="2" />
                 <path stroke-linecap="round" stroke-linejoin="round" d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01" />
@@ -749,7 +753,7 @@
           <!-- 2. Ikon Lihat Data Absensi Keseluruhan (ClipboardList) -->
           <div class="relative group/btn">
             <button type="button" onclick="bukaModalRiwayatAbsensiPiket()" aria-label="Lihat Data Absensi Keseluruhan"
-                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-white/45 hover:bg-[#003332] dark:bg-white/10 dark:hover:bg-[#003332] text-[#002423] dark:text-[#BDCDCF] hover:text-white border border-white/60 dark:border-white/15 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-200 hover:scale-105 active:scale-95 cursor-pointer shadow-2xs">
+                    class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-white/45 hover:bg-[#003332] dark:bg-white/10 dark:hover:bg-[#003332] text-[#002423] dark:text-[#BDCDCF] hover:text-white border border-white/60 dark:border-white/15 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-200 hover:scale-105 active:scale-95 cursor-pointer shadow-2xs">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                 <rect x="8" y="2" width="8" height="4" rx="1" />
                 <path stroke-linecap="round" stroke-linejoin="round" d="M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2" />
@@ -764,7 +768,7 @@
           <!-- 3. Ikon Isi Absensi Piket Baru (Tactile Primary Icon Button) -->
           <div class="relative group/btn">
             <button type="button" onclick="openModal('modal-piket')" aria-label="Isi Absensi Piket Guru"
-                    class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#003332] hover:bg-[#0a4f4d] text-[#BDCDCF] hover:text-white border border-white/25 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-200 hover:scale-105 active:scale-95 cursor-pointer shadow-md">
+                    class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-[#003332] hover:bg-[#0a4f4d] text-[#BDCDCF] hover:text-white border border-white/25 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-200 hover:scale-105 active:scale-95 cursor-pointer shadow-md">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
               </svg>
@@ -905,8 +909,8 @@
     <!-- ===================================================== -->
     <!-- MODAL JADWAL PIKET GURU SEPEKAN (SENIN - JUMAT)       -->
     <!-- ===================================================== -->
-    <div id="modal-jadwal-piket-sepekan" class="app-modal" onclick="handleBackdropClick(event, 'modal-jadwal-piket-sepekan')">
-      <div class="glass-panel bg-white dark:bg-[#0d1b1a] w-full max-w-5xl h-[90vh] overflow-hidden flex flex-col shadow-2xl rounded-[30px] border border-white/40">
+    <div id="modal-jadwal-piket-sepekan" class="app-modal pk-native-sheet-modal" onclick="handleBackdropClick(event, 'modal-jadwal-piket-sepekan')">
+      <div class="pk-native-sheet-panel glass-panel bg-white dark:bg-[#0d1b1a] w-full max-w-5xl h-[100dvh] sm:h-[90vh] overflow-hidden flex flex-col shadow-2xl rounded-none sm:rounded-[30px] border border-white/40">
         
         <!-- Header Modal Jadwal Sepekan -->
         <div class="bg-[#003332] text-white p-4 sm:p-5 flex items-center justify-between gap-3 shrink-0 border-b border-white/15">
@@ -986,8 +990,8 @@
     <!-- ===================================================== -->
     <!-- MODAL DATA & RIWAYAT PRESENSI PIKET KESELURUHAN       -->
     <!-- ===================================================== -->
-    <div id="modal-riwayat-absensi-piket" class="app-modal" onclick="handleBackdropClick(event, 'modal-riwayat-absensi-piket')">
-      <div class="glass-panel bg-white dark:bg-[#0d1b1a] w-full max-w-6xl h-[90vh] overflow-hidden flex flex-col shadow-2xl rounded-[30px] border border-white/40">
+    <div id="modal-riwayat-absensi-piket" class="app-modal pk-native-sheet-modal" onclick="handleBackdropClick(event, 'modal-riwayat-absensi-piket')">
+      <div class="pk-native-sheet-panel glass-panel bg-white dark:bg-[#0d1b1a] w-full max-w-6xl h-[100dvh] sm:h-[90vh] overflow-hidden flex flex-col shadow-2xl rounded-none sm:rounded-[30px] border border-white/40">
         <!-- Header -->
         <div class="relative z-20 bg-[#003332] text-white px-4 sm:px-5 py-3.5 flex items-center justify-between gap-3 shrink-0 border-b border-white/15">
           <div class="flex items-center gap-3 min-w-0">
@@ -1128,14 +1132,14 @@
       <!-- HEADER ATAS: BADGE HERO-TONE ROUNDED-XL + SEGMENTED FILTER WAKTU -->
       <div class="space-y-3.5">
         <div class="flex flex-wrap items-center justify-between border-b border-white/35 dark:border-white/10 pb-3 gap-3">
-          <div class="hero-tone-header-badge rounded-xl px-3.5 py-2 inline-flex items-center gap-2.5 w-fit max-w-full">
+          <div class="hero-tone-header-badge rounded-xl px-3 py-2 sm:px-3.5 sm:py-2 inline-flex items-center gap-2 sm:gap-2.5 w-fit max-w-full">
             <span class="bg-white/10 p-1.5 rounded-lg text-emerald-300 flex items-center justify-center shrink-0">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18" />
                 <path stroke-linecap="round" stroke-linejoin="round" d="M18 17V9M13 17V5M8 17v-3" />
               </svg>
             </span>
-            <h3 class="text-sm sm:text-base font-extrabold tracking-wide uppercase text-white leading-tight truncate">
+            <h3 class="text-[11.5px] sm:text-sm md:text-base font-extrabold tracking-wide uppercase text-white leading-snug whitespace-normal">
               INSIGHT &amp; PERSURATAN DIGITAL MADRASAH
             </h3>
           </div>
@@ -1482,16 +1486,16 @@
   }
 </style>
 
-<div id="modal-tentang" class="app-modal" onclick="handleBackdropClick(event, 'modal-tentang')">
-  <div class="tentang-sys-canvas w-full max-w-5xl h-[90vh] overflow-hidden flex flex-col rounded-[32px] text-[#0f292a] relative" onclick="event.stopPropagation()">
+<div id="modal-tentang" class="app-modal pk-native-sheet-modal" onclick="handleBackdropClick(event, 'modal-tentang')">
+  <div class="pk-native-sheet-panel tentang-sys-canvas w-full max-w-5xl h-[100dvh] sm:h-[90vh] overflow-hidden flex flex-col rounded-none sm:rounded-[32px] text-[#0f292a] relative" onclick="event.stopPropagation()">
     
     <!-- Pantulan Cahaya Specular Atas -->
     <div class="absolute inset-x-0 top-0 h-[1.5px] bg-gradient-to-r from-transparent via-white to-transparent pointer-events-none"></div>
 
-    <!-- HEADER MODAL: SOFT PEARL GLASS -->
-    <div class="px-4 sm:px-5 py-3.5 flex flex-wrap items-center justify-between gap-3 border-b border-white/70 bg-white/55 shrink-0">
-      <div class="flex items-center gap-3 min-w-0">
-        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl sys-tactile-btn-active flex items-center justify-center shrink-0">
+    <!-- HEADER MODAL: NATIVE APPBAR (BARIS 1) + COMPACT PERIODE STRIP (BARIS 2 HP / 1 BARIS DESKTOP) -->
+    <div class="px-3.5 sm:px-5 py-2.5 sm:py-3.5 flex flex-wrap items-center justify-between gap-2 sm:gap-3 border-b border-white/70 bg-white/55 shrink-0">
+      <div class="order-1 flex-1 min-w-0 flex items-center gap-2.5 sm:gap-3">
+        <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl sys-tactile-btn-active flex items-center justify-center shrink-0">
           <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24">
             <line x1="3" y1="22" x2="21" y2="22" stroke-linecap="round"/>
             <line x1="6" y1="18" x2="6" y2="11" stroke-linecap="round"/>
@@ -1501,30 +1505,35 @@
             <polygon points="12 2 20 7 4 7" stroke-linejoin="round"/>
           </svg>
         </div>
-        <h3 class="font-black text-sm sm:text-lg tracking-tight text-[#002423] truncate">TENTANG BIDANG KESISWAAN</h3>
+        <h3 class="font-black text-[13.5px] sm:text-lg tracking-tight text-[#002423] truncate">
+          <span class="sm:hidden">TENTANG KESISWAAN</span>
+          <span class="hidden sm:inline">TENTANG BIDANG KESISWAAN</span>
+        </h3>
       </div>
 
-      <div class="flex items-center gap-2 shrink-0">
-        <select id="select-periode-tentang" onchange="gantiPeriodeTentang(this.value)" aria-label="Pilih Periode Tahun Ajaran"
-                class="sys-tactile-btn-active text-white font-extrabold text-xs rounded-xl px-3 h-9 outline-none cursor-pointer shadow-xs">
-          <option value="2026/2027" selected class="text-slate-900 bg-white">● 2026/2027</option>
-          <option value="2025/2026" class="text-slate-900 bg-white">○ 2025/2026</option>
-        </select>
+      <div class="order-3 md:order-2 w-full md:w-auto flex items-center justify-between md:justify-end gap-2 pt-2 md:pt-0 mt-1 md:mt-0 border-t border-black/[0.06] md:border-t-0 shrink-0">
+        <div class="flex items-center gap-2">
+          <select id="select-periode-tentang" onchange="gantiPeriodeTentang(this.value)" aria-label="Pilih Periode Tahun Ajaran"
+                  class="sys-tactile-btn-active text-white font-extrabold text-[11.5px] sm:text-xs rounded-lg sm:rounded-xl px-2.5 sm:px-3 h-8 sm:h-9 outline-none cursor-pointer shadow-xs">
+            <option value="2026/2027" selected class="text-slate-900 bg-white">● 2026/2027</option>
+            <option value="2025/2026" class="text-slate-900 bg-white">○ 2025/2026</option>
+          </select>
 
-        <button type="button" id="btn-admin-add-periode-tentang" onclick="openModalTambahPeriode()" title="Buka Periode Tahun Ajaran Baru" aria-label="Buka Periode Tahun Ajaran Baru"
-                class="hidden w-9 h-9 rounded-xl sys-tactile-btn items-center justify-center cursor-pointer shrink-0">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 2v4M16 2v4M3 10h18M12 14v4M10 16h4"/><rect width="18" height="18" x="3" y="4" rx="2"/></svg>
-        </button>
-
-        <button type="button" onclick="closeModal('modal-tentang')" aria-label="Tutup Jendela"
-                class="w-9 h-9 rounded-xl kesiswaan-close-btn flex items-center justify-center cursor-pointer shrink-0">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6L6 18M6 6l12 12"/></svg>
-        </button>
+          <button type="button" id="btn-admin-add-periode-tentang" onclick="openModalTambahPeriode()" title="Buka Periode Tahun Ajaran Baru" aria-label="Buka Periode Tahun Ajaran Baru"
+                  class="hidden w-8 h-8 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl sys-tactile-btn items-center justify-center cursor-pointer shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 2v4M16 2v4M3 10h18M12 14v4M10 16h4"/><rect width="18" height="18" x="3" y="4" rx="2"/></svg>
+          </button>
+        </div>
       </div>
+
+      <button type="button" onclick="closeModal('modal-tentang')" aria-label="Tutup Jendela"
+              class="order-2 md:order-3 w-8 h-8 sm:w-9 sm:h-9 rounded-xl kesiswaan-close-btn flex items-center justify-center cursor-pointer shrink-0">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
     </div>
 
-    <!-- DOCK 5 TOMBOL SUB-TAB (TACTILE DAYLIGHT BUTTONS + LUCIDE VECTOR ICONS) -->
-    <div class="px-4 sm:px-6 py-3 bg-white/35 border-b border-white/65 shrink-0">
+    <!-- DOCK 5 TOMBOL SUB-TAB (1 BARIS SCROLLABLE HP / GRID DESKTOP) -->
+    <div class="px-3.5 sm:px-6 py-2 sm:py-3 bg-white/35 border-b border-white/65 shrink-0">
       <div id="tentang-subtab-bar" class="relative grid grid-cols-2 sm:grid-cols-5 gap-2">
         
         <button type="button" onclick="switchTentangTab('visimisi')" id="tab-btn-visimisi"
@@ -2179,45 +2188,47 @@
   }
 </style>
 
-<div id="modal-karakter" class="app-modal" onclick="handleBackdropClick(event, 'modal-karakter')">
-  <div class="w-full max-w-5xl h-[92vh] overflow-hidden flex flex-col rounded-3xl shadow-2xl relative">
+<div id="modal-karakter" class="app-modal pk-native-sheet-modal" onclick="handleBackdropClick(event, 'modal-karakter')">
+  <div class="pk-native-sheet-panel w-full max-w-5xl h-[100dvh] sm:h-[92vh] overflow-hidden flex flex-col rounded-none sm:rounded-3xl shadow-2xl relative">
 
-    <!-- 1. HEADER MODAL TPK: JUDUL BERSIH DI KIRI & [PERIODE] [CLOSE X] DI KANAN -->
-    <div class="relative p-3 sm:p-3.5 flex items-center justify-between shrink-0 gap-3 border-b border-white/10">
+    <!-- 1. HEADER MODAL TPK: NATIVE APPBAR (BARIS 1) + COMPACT PERIODE STRIP (BARIS 2 HP / 1 BARIS DESKTOP) -->
+    <div class="relative px-3.5 sm:px-4 py-2.5 sm:py-3.5 flex flex-wrap items-center justify-between shrink-0 gap-2 sm:gap-3 border-b border-white/10">
       <div class="absolute inset-x-0 top-0 h-[1px] bg-gradient-to-r from-transparent via-white/75 to-transparent pointer-events-none"></div>
 
-      <div class="flex items-center gap-3 min-w-0 z-10">
+      <div class="order-1 flex-1 min-w-0 flex items-center gap-2.5 sm:gap-3 z-10">
         <div id="tpk-logo-header-box" onclick="openTPKLogoPreviewModal()" 
-             class="w-10 h-10 rounded-2xl font-black text-xs shrink-0 flex items-center justify-center cursor-pointer hover:scale-105 transition">
+             class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl sm:rounded-2xl font-black text-xs shrink-0 flex items-center justify-center cursor-pointer hover:scale-105 transition">
           TPK
         </div>
 
         <div class="min-w-0">
-          <h3 id="tpk-title-text" class="font-black text-sm sm:text-base text-black tracking-tight truncate leading-tight">Tim Pengawal Karakter</h3>
+          <h3 id="tpk-title-text" class="font-black text-[13.5px] sm:text-base text-black tracking-tight truncate leading-tight">Tim Pengawal Karakter</h3>
           <p id="tpk-slogan-sub" class="hidden"></p>
         </div>
       </div>
 
-      <div class="flex items-center gap-2 z-10 shrink-0">
-        <select id="tpk-period-select" onchange="switchTPKPeriode(this.value)" title="Pilih Periode TPK"
-                class="h-9 px-3 rounded-xl font-extrabold text-xs outline-none cursor-pointer transition">
-        </select>
+      <div class="order-3 md:order-2 w-full md:w-auto flex items-center justify-between md:justify-end gap-2 pt-2 md:pt-0 mt-1 md:mt-0 border-t border-black/[0.06] dark:border-white/10 md:border-t-0 z-10 shrink-0">
+        <div class="flex items-center gap-2">
+          <select id="tpk-period-select" onchange="switchTPKPeriode(this.value)" title="Pilih Periode TPK"
+                  class="h-8 sm:h-9 px-2.5 sm:px-3 rounded-lg sm:rounded-xl font-extrabold text-[11.5px] sm:text-xs outline-none cursor-pointer transition">
+          </select>
 
-        <button type="button" id="btn-admin-add-periode-tpk" onclick="openModalTambahPeriode()" title="Buka Periode Tahun Ajaran Baru" aria-label="Buka Periode Tahun Ajaran Baru"
-                class="hidden w-9 h-9 rounded-xl tpk-macos-icon-btn items-center justify-center cursor-pointer shrink-0">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 2v4M16 2v4M3 10h18M12 14v4M10 16h4"/><rect width="18" height="18" x="3" y="4" rx="2"/></svg>
-        </button>
+          <button type="button" id="btn-admin-add-periode-tpk" onclick="openModalTambahPeriode()" title="Buka Periode Tahun Ajaran Baru" aria-label="Buka Periode Tahun Ajaran Baru"
+                  class="hidden w-8 h-8 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl tpk-macos-icon-btn items-center justify-center cursor-pointer shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 2v4M16 2v4M3 10h18M12 14v4M10 16h4"/><rect width="18" height="18" x="3" y="4" rx="2"/></svg>
+          </button>
 
-        <button type="button" onclick="triggerManualSync(this)" title="Sinkronkan Data Portal" aria-label="Sinkronkan Data Portal"
-                class="w-9 h-9 rounded-xl tpk-macos-icon-btn flex items-center justify-center cursor-pointer shrink-0">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 3v5h5"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path stroke-linecap="round" stroke-linejoin="round" d="M16 16h5v5"/></svg>
-        </button>
-
-        <button type="button" onclick="closeModal('modal-karakter')" title="Tutup Jendela" aria-label="Tutup Jendela"
-                class="w-9 h-9 rounded-xl kesiswaan-close-btn flex items-center justify-center cursor-pointer shrink-0">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6L6 18M6 6l12 12"/></svg>
-        </button>
+          <button type="button" onclick="triggerManualSync(this)" title="Sinkronkan Data Portal" aria-label="Sinkronkan Data Portal"
+                  class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl tpk-macos-icon-btn flex items-center justify-center cursor-pointer shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 3v5h5"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path stroke-linecap="round" stroke-linejoin="round" d="M16 16h5v5"/></svg>
+          </button>
+        </div>
       </div>
+
+      <button type="button" onclick="closeModal('modal-karakter')" title="Tutup Jendela" aria-label="Tutup Jendela"
+              class="order-2 md:order-3 w-8 h-8 sm:w-9 sm:h-9 rounded-xl kesiswaan-close-btn flex items-center justify-center cursor-pointer shrink-0 z-10">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
     </div>
 
     <!-- BANNER MODE ADMIN TPK -->
@@ -2226,8 +2237,8 @@
       <span id="tpk-admin-banner-text">Mode Pengelola TPK Aktif</span>
     </div>
 
-    <!-- 2. DERETAN 7 SUB-TAB TPK: IKON MONOLINE VECTOR TAKTIL (TEMA GAMBAR 4) -->
-    <div class="px-4 sm:px-6 pt-3 pb-1 shrink-0">
+    <!-- 2. DERETAN 7 SUB-TAB TPK: 1 BARIS SCROLLABLE HP / 7 KOLOM DESKTOP -->
+    <div class="px-3.5 sm:px-6 py-2 sm:pt-3 sm:pb-1 shrink-0">
       <div id="tpk-subtab-bar" class="relative w-full p-1.5 rounded-2xl grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-1.5">
         
         <!-- 1. Logo TPK (Shield Check Vector) -->
@@ -2984,16 +2995,16 @@
   }
 </style>
 
-<div id="modal-timeline" class="app-modal" onclick="handleBackdropClick(event, 'modal-timeline')">
-  <div class="timeline-celadon-canvas w-full max-w-5xl h-[90vh] overflow-hidden flex flex-col shadow-2xl rounded-[32px] text-[#002423] relative" onclick="event.stopPropagation()">
+<div id="modal-timeline" class="app-modal pk-native-sheet-modal" onclick="handleBackdropClick(event, 'modal-timeline')">
+  <div class="pk-native-sheet-panel timeline-celadon-canvas w-full max-w-5xl h-[100dvh] sm:h-[90vh] overflow-hidden flex flex-col shadow-2xl rounded-none sm:rounded-[32px] text-[#002423] relative" onclick="event.stopPropagation()">
     
     <!-- Pantulan Cahaya Specular Atas -->
     <div class="absolute inset-x-0 top-0 h-[1.5px] bg-gradient-to-r from-transparent via-white to-transparent pointer-events-none"></div>
 
-    <!-- HEADER MODAL TIMELINE: SERAGAM DENGAN TENTANG BIDANG KESISWAAN -->
-    <div class="px-4 sm:px-5 py-3.5 flex flex-wrap items-center justify-between gap-3 border-b border-white/70 dark:border-white/12 bg-white/55 dark:bg-black/20 shrink-0">
-      <div class="flex items-center gap-3 min-w-0">
-        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl tl-tactile-btn-active flex items-center justify-center shrink-0">
+    <!-- HEADER MODAL TIMELINE: NATIVE APPBAR (BARIS 1) + COMPACT PERIODE STRIP (BARIS 2 HP / 1 BARIS DESKTOP) -->
+    <div class="px-3.5 sm:px-5 py-2.5 sm:py-3.5 flex flex-wrap items-center justify-between gap-2 sm:gap-3 border-b border-white/70 dark:border-white/12 bg-white/55 dark:bg-black/20 shrink-0">
+      <div class="order-1 flex-1 min-w-0 flex items-center gap-2.5 sm:gap-3">
+        <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl tl-tactile-btn-active flex items-center justify-center shrink-0">
           <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24">
             <rect width="18" height="18" x="3" y="4" rx="2" ry="2"/>
             <line x1="16" y1="2" x2="16" y2="6" stroke-linecap="round"/>
@@ -3001,32 +3012,37 @@
             <line x1="3" y1="10" x2="21" y2="10" stroke-linecap="round"/>
           </svg>
         </div>
-        <h3 class="font-black text-sm sm:text-lg tracking-tight text-[#002423] dark:text-emerald-50 truncate">ARSIP AGENDA &amp; KEGIATAN KESISWAAN</h3>
+        <h3 class="font-black text-[13.5px] sm:text-lg tracking-tight text-[#002423] dark:text-emerald-50 truncate">
+          <span class="sm:hidden">TIMELINE KESISWAAN</span>
+          <span class="hidden sm:inline">ARSIP AGENDA &amp; KEGIATAN KESISWAAN</span>
+        </h3>
       </div>
 
-      <!-- Pemilih Periode Spesifik, Sinkronisasi Cepat & Tombol Tutup -->
-      <div class="flex items-center gap-2 shrink-0">
-        <select id="select-periode-timeline" onchange="gantiPeriodeTimeline(this.value)" title="Pilih Periode Tahun Ajaran" aria-label="Pilih Periode Tahun Ajaran"
-                class="tl-tactile-btn-active text-white font-extrabold text-xs rounded-xl px-3 h-9 outline-none cursor-pointer shadow-xs">
-          <option value="2026/2027" selected class="text-slate-900 bg-white">● 2026/2027</option>
-          <option value="2025/2026" class="text-slate-900 bg-white">○ 2025/2026</option>
-        </select>
+      <!-- Pemilih Periode Spesifik & Sinkronisasi Cepat -->
+      <div class="order-3 md:order-2 w-full md:w-auto flex items-center justify-between md:justify-end gap-2 pt-2 md:pt-0 mt-1 md:mt-0 border-t border-black/[0.06] dark:border-white/10 md:border-t-0 shrink-0">
+        <div class="flex items-center gap-2">
+          <select id="select-periode-timeline" onchange="gantiPeriodeTimeline(this.value)" title="Pilih Periode Tahun Ajaran" aria-label="Pilih Periode Tahun Ajaran"
+                  class="tl-tactile-btn-active text-white font-extrabold text-[11.5px] sm:text-xs rounded-lg sm:rounded-xl px-2.5 sm:px-3 h-8 sm:h-9 outline-none cursor-pointer shadow-xs">
+            <option value="2026/2027" selected class="text-slate-900 bg-white">● 2026/2027</option>
+            <option value="2025/2026" class="text-slate-900 bg-white">○ 2025/2026</option>
+          </select>
 
-        <button type="button" id="btn-admin-add-periode-timeline" onclick="openModalTambahPeriode()" title="Buka Periode Tahun Ajaran Baru" aria-label="Buka Periode Tahun Ajaran Baru"
-                class="hidden w-9 h-9 rounded-xl tl-tactile-btn items-center justify-center cursor-pointer shrink-0">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 2v4M16 2v4M3 10h18M12 14v4M10 16h4"/><rect width="18" height="18" x="3" y="4" rx="2"/></svg>
-        </button>
+          <button type="button" id="btn-admin-add-periode-timeline" onclick="openModalTambahPeriode()" title="Buka Periode Tahun Ajaran Baru" aria-label="Buka Periode Tahun Ajaran Baru"
+                  class="hidden w-8 h-8 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl tl-tactile-btn items-center justify-center cursor-pointer shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 2v4M16 2v4M3 10h18M12 14v4M10 16h4"/><rect width="18" height="18" x="3" y="4" rx="2"/></svg>
+          </button>
 
-        <button type="button" onclick="triggerManualSync(this)" title="Sinkronkan Data Portal" aria-label="Sinkronkan Data Portal"
-                class="w-9 h-9 rounded-xl tl-tactile-btn flex items-center justify-center cursor-pointer shrink-0">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 3v5h5"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path stroke-linecap="round" stroke-linejoin="round" d="M16 16h5v5"/></svg>
-        </button>
-
-        <button type="button" onclick="closeModal('modal-timeline')" title="Tutup Jendela" aria-label="Tutup Jendela"
-                class="w-9 h-9 rounded-xl kesiswaan-close-btn flex items-center justify-center cursor-pointer shrink-0">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6L6 18M6 6l12 12"/></svg>
-        </button>
+          <button type="button" onclick="triggerManualSync(this)" title="Sinkronkan Data Portal" aria-label="Sinkronkan Data Portal"
+                  class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl tl-tactile-btn flex items-center justify-center cursor-pointer shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 3v5h5"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path stroke-linecap="round" stroke-linejoin="round" d="M16 16h5v5"/></svg>
+          </button>
+        </div>
       </div>
+
+      <button type="button" onclick="closeModal('modal-timeline')" title="Tutup Jendela" aria-label="Tutup Jendela"
+              class="order-2 md:order-3 w-8 h-8 sm:w-9 sm:h-9 rounded-xl kesiswaan-close-btn flex items-center justify-center cursor-pointer shrink-0">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
     </div>
 
     <!-- DOCK 2 SUBTAB MENU (LUCIDE VECTOR ICONS) -->
@@ -3384,31 +3400,35 @@
 <!-- ===================================================== -->
 <!-- 1. MODAL KATALOG DIREKTORI ORGANISASI (3x3 GRID)      -->
 <!-- ===================================================== -->
-<div id="modal-organisasi" class="app-modal" onclick="handleBackdropClick(event, 'modal-organisasi')">
-  <div class="glass-panel bg-white dark:bg-[#13221b] w-full max-w-5xl h-[90vh] overflow-hidden flex flex-col shadow-2xl rounded-[32px]">
+<div id="modal-organisasi" class="app-modal pk-native-sheet-modal" onclick="handleBackdropClick(event, 'modal-organisasi')">
+  <div class="pk-native-sheet-panel glass-panel bg-white dark:bg-[#13221b] w-full max-w-5xl h-[100dvh] sm:h-[90vh] overflow-hidden flex flex-col shadow-2xl rounded-none sm:rounded-[32px]">
     
-    <!-- HEADER MODAL ORGANISASI -->
-    <div class="relative p-3.5 sm:p-4 flex flex-wrap items-center justify-between shrink-0 gap-3 border-b border-white/10 overflow-hidden">
+    <!-- HEADER MODAL ORGANISASI (1 BARIS PRESISI DI HP & DESKTOP) -->
+    <div class="relative px-3.5 py-2.5 sm:p-4 flex items-center justify-between shrink-0 gap-2 sm:gap-3 border-b border-white/10 overflow-hidden">
       <div class="absolute inset-x-0 top-0 h-[1px] bg-gradient-to-r from-transparent via-white/65 to-transparent pointer-events-none"></div>
 
-      <div class="flex items-center gap-3 min-w-0 relative z-10">
-        <div class="w-10 h-10 rounded-2xl bg-white/40 border border-[#004d4a]/30 text-[#003332] flex items-center justify-center shrink-0 shadow-2xs">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><line x1="3" y1="22" x2="21" y2="22" stroke-linecap="round"/><line x1="6" y1="18" x2="6" y2="11" stroke-linecap="round"/><line x1="10" y1="18" x2="10" y2="11" stroke-linecap="round"/><line x1="14" y1="18" x2="14" y2="11" stroke-linecap="round"/><line x1="18" y1="18" x2="18" y2="11" stroke-linecap="round"/><polygon points="12 2 20 7 4 7" stroke-linejoin="round"/></svg>
+      <div class="flex items-center gap-2.5 sm:gap-3 min-w-0 flex-1 relative z-10">
+        <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl sm:rounded-2xl bg-white/40 border border-[#004d4a]/30 text-[#003332] flex items-center justify-center shrink-0 shadow-2xs">
+          <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><line x1="3" y1="22" x2="21" y2="22" stroke-linecap="round"/><line x1="6" y1="18" x2="6" y2="11" stroke-linecap="round"/><line x1="10" y1="18" x2="10" y2="11" stroke-linecap="round"/><line x1="14" y1="18" x2="14" y2="11" stroke-linecap="round"/><line x1="18" y1="18" x2="18" y2="11" stroke-linecap="round"/><polygon points="12 2 20 7 4 7" stroke-linejoin="round"/></svg>
         </div>
         <div class="min-w-0">
-          <h3 class="font-extrabold text-sm sm:text-base text-black tracking-tight truncate">Direktori Organisasi &amp; Ekstrakurikuler</h3>
-          <p class="text-[11px] text-black/75 truncate max-w-xs font-semibold italic mt-0.5">MAN 2 Kota Makassar</p>
+          <h3 class="font-extrabold text-[14px] sm:text-base text-black tracking-tight leading-tight truncate">
+            <span class="sm:hidden">Organisasi &amp; Ekskul</span>
+            <span class="hidden sm:inline">Direktori Organisasi &amp; Ekstrakurikuler</span>
+          </h3>
+          <p class="text-[10.5px] sm:text-[11px] text-black/75 truncate max-w-xs font-semibold italic mt-0.5">MAN 2 Kota Makassar</p>
         </div>
       </div>
 
-      <div class="flex items-center gap-2 shrink-0 relative z-10">
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0 relative z-10">
         <button type="button" id="btn-admin-add-ekskul" onclick="openModalTambahEkskul()" title="Tambah Organisasi / Ekskul Baru"
-                class="hidden items-center gap-1.5 h-9 px-3.5 rounded-xl bg-[#072B28] hover:bg-emerald-900 text-white font-extrabold text-xs border border-white/25 shadow-sm cursor-pointer transition shrink-0">
+                class="hidden items-center gap-1 sm:gap-1.5 h-8 sm:h-9 px-2.5 sm:px-3.5 rounded-xl bg-[#072B28] hover:bg-emerald-900 text-white font-bold sm:font-extrabold text-[11px] sm:text-xs border border-white/25 shadow-sm cursor-pointer transition shrink-0">
           <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
-          <span>Tambah Ekskul</span>
+          <span class="sm:hidden">Ekskul</span>
+          <span class="hidden sm:inline">Tambah Ekskul</span>
         </button>
 
-        <button type="button" onclick="closeModal('modal-organisasi')" title="Tutup ke Halaman Utama" aria-label="Tutup ke Halaman Utama" class="w-9 h-9 rounded-xl kesiswaan-close-btn flex items-center justify-center cursor-pointer shrink-0">
+        <button type="button" onclick="closeModal('modal-organisasi')" title="Tutup ke Halaman Utama" aria-label="Tutup ke Halaman Utama" class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl kesiswaan-close-btn flex items-center justify-center cursor-pointer shrink-0">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
       </div>
@@ -3416,7 +3436,7 @@
 
     <!-- AREA GRID KATALOG DINAMIS 3 KOLOM -->
     <div class="p-3 sm:p-4 overflow-y-auto flex-1 min-h-0">
-      <div id="org-list-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3.5 auto-rows-fr pb-2">
+      <div id="org-list-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5 sm:gap-3.5 auto-rows-fr pb-2">
         <div class="col-span-full py-12 text-center text-[#12385b] font-extrabold text-xs animate-pulse">Menghubungkan ke direktori organisasi...</div>
       </div>
     </div>
@@ -3427,66 +3447,85 @@
 <!-- ===================================================== -->
 <!-- 2. MODAL DETAIL ORGANISASI (PRO DASHBOARD)            -->
 <!-- ===================================================== -->
-<div id="modal-detail-organisasi" class="app-modal" onclick="handleBackdropClick(event, 'modal-detail-organisasi')">
-  <div class="w-full max-w-5xl h-[92vh] overflow-hidden flex flex-col rounded-3xl shadow-2xl relative">
+<div id="modal-detail-organisasi" class="app-modal pk-native-sheet-modal" onclick="handleBackdropClick(event, 'modal-detail-organisasi')">
+  <div class="pk-native-sheet-panel w-full max-w-5xl h-[100dvh] sm:h-[92vh] overflow-hidden flex flex-col rounded-none sm:rounded-3xl shadow-2xl relative">
 
-    <!-- 1. HEADER DETAIL ORGANISASI: KIRI (LOGO + NAMA) & KANAN ([PERIODE] [BACK <] [CLOSE X]) -->
-    <div class="relative p-3 sm:p-3.5 flex items-center justify-between shrink-0 gap-3 border-b border-white/10">
+    <!-- 1. HEADER DETAIL ORGANISASI: ANTI-TUMPUK (BARIS 1: BACK + LOGO + NAMA + CLOSE | BARIS 2 HP: PERIODE + SYNC + MODE EDIT) -->
+    <div class="relative px-3 py-2.5 sm:p-3.5 flex flex-wrap items-center justify-between shrink-0 gap-2 sm:gap-3 border-b border-white/10">
       <div class="absolute inset-x-0 top-0 h-[1px] bg-gradient-to-r from-transparent via-white/65 to-transparent pointer-events-none"></div>
 
-      <!-- Kiri: Logo + Nama Organisasi (Bersih Tanpa Ikon Instagram di Atas) -->
-      <div class="flex items-center gap-3 min-w-0 z-10">
+      <!-- Kiri: Back (Mobile) + Logo + Nama Organisasi -->
+      <div class="order-1 flex-1 min-w-0 flex items-center gap-2 sm:gap-3 z-10">
+        <button type="button" onclick="closeModal('modal-detail-organisasi'); openModal('modal-organisasi');" 
+                class="md:hidden w-8 h-8 rounded-xl org-tactile-btn flex items-center justify-center font-bold cursor-pointer shrink-0" 
+                title="Kembali ke Direktori Organisasi" aria-label="Kembali">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+
         <div id="detail-org-logo-container" onclick="openOrgLogoPreviewModal()" 
-             class="w-10 h-10 shrink-0 flex items-center justify-center text-[#003332] cursor-pointer hover:scale-105 transition" title="Logo Organisasi">
+             class="w-8 h-8 sm:w-10 sm:h-10 shrink-0 flex items-center justify-center text-[#003332] cursor-pointer hover:scale-105 transition" title="Logo Organisasi">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><line x1="3" y1="22" x2="21" y2="22" stroke-linecap="round"/><line x1="6" y1="18" x2="6" y2="11" stroke-linecap="round"/><line x1="10" y1="18" x2="10" y2="11" stroke-linecap="round"/><line x1="14" y1="18" x2="14" y2="11" stroke-linecap="round"/><line x1="18" y1="18" x2="18" y2="11" stroke-linecap="round"/><polygon points="12 2 20 7 4 7" stroke-linejoin="round"/></svg>
         </div>
 
-        <div class="flex items-center gap-2.5 flex-wrap min-w-0">
+        <div class="min-w-0 flex-1">
           <h3 id="detail-org-nama" class="font-black text-sm sm:text-base text-black tracking-tight truncate leading-tight">-</h3>
-          <span id="detail-org-slogan-sub" class="hidden"></span>
+          <span id="detail-org-slogan-sub" class="block text-[10px] truncate opacity-70 leading-tight mt-0.5 md:hidden"></span>
         </div>
       </div>
 
-      <!-- Kanan: [Periode] [Sync] [Back <] [Close X] Seukuran & Seragam (h-9 / 36px) -->
-      <div class="flex items-center gap-2 z-10 shrink-0">
-        <select id="detail-org-period-select" onchange="switchOrgPeriode(this.value)" title="Pilih Periode Kepengurusan"
-                class="h-9 px-3 rounded-xl font-extrabold text-xs outline-none cursor-pointer transition">
-        </select>
+      <!-- Baris 2 di Mobile / Tengah-Kanan di Desktop: [Periode] [+ Periode] [Sync] & [Mode Edit Pill Mobile] -->
+      <div class="order-3 md:order-2 w-full md:w-auto flex items-center justify-between md:justify-end gap-1.5 sm:gap-2 pt-2 md:pt-0 mt-1 md:mt-0 border-t border-black/[0.06] dark:border-white/10 md:border-t-0 z-10 shrink-0">
+        <div class="flex items-center gap-1.5 sm:gap-2">
+          <select id="detail-org-period-select" onchange="switchOrgPeriode(this.value)" title="Pilih Periode Kepengurusan"
+                  class="h-7 md:h-9 px-2.5 md:px-3 rounded-lg md:rounded-xl font-extrabold text-[11px] md:text-xs outline-none cursor-pointer transition">
+          </select>
 
-        <button type="button" id="btn-admin-add-periode-org" onclick="openModalTambahPeriode()" title="Buka Periode Tahun Ajaran Baru" aria-label="Buka Periode Tahun Ajaran Baru"
-                class="hidden w-9 h-9 rounded-xl org-tactile-btn items-center justify-center font-bold cursor-pointer shrink-0">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 2v4M16 2v4M3 10h18M12 14v4M10 16h4"/><rect width="18" height="18" x="3" y="4" rx="2"/></svg>
-        </button>
+          <button type="button" id="btn-admin-add-periode-org" onclick="openModalTambahPeriode()" title="Buka Periode Tahun Ajaran Baru" aria-label="Buka Periode Tahun Ajaran Baru"
+                  class="hidden w-7 h-7 md:w-9 md:h-9 rounded-lg md:rounded-xl org-tactile-btn items-center justify-center font-bold cursor-pointer shrink-0">
+            <svg class="w-3.5 h-3.5 md:w-4 md:h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 2v4M16 2v4M3 10h18M12 14v4M10 16h4"/><rect width="18" height="18" x="3" y="4" rx="2"/></svg>
+          </button>
 
-        <button type="button" onclick="triggerManualSync(this)" title="Sinkronkan Data Portal" aria-label="Sinkronkan Data Portal"
-                class="w-9 h-9 rounded-xl org-tactile-btn flex items-center justify-center font-bold cursor-pointer shrink-0">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 3v5h5"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path stroke-linecap="round" stroke-linejoin="round" d="M16 16h5v5"/></svg>
-        </button>
+          <button type="button" onclick="triggerManualSync(this)" title="Sinkronkan Data Portal" aria-label="Sinkronkan Data Portal"
+                  class="w-7 h-7 md:w-9 md:h-9 rounded-lg md:rounded-xl org-tactile-btn flex items-center justify-center font-bold cursor-pointer shrink-0">
+            <svg class="w-3.5 h-3.5 md:w-4 md:h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 3v5h5"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path stroke-linecap="round" stroke-linejoin="round" d="M16 16h5v5"/></svg>
+          </button>
+        </div>
 
+        <span id="org-admin-mobile-pill" class="hidden md:hidden h-7 px-2.5 rounded-lg bg-emerald-700/15 text-emerald-900 dark:text-emerald-200 text-[10px] font-bold items-center gap-1 shrink-0">
+          <svg class="w-3 h-3 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path stroke-linecap="round" stroke-linejoin="round" d="m9 12 2 2 4-4"/></svg>
+          <span>Mode Edit</span>
+        </span>
+      </div>
+
+      <!-- Kanan Baris 1: [Back < Desktop] + [Close X] -->
+      <div class="order-2 md:order-3 flex items-center gap-2 z-10 shrink-0">
         <button type="button" onclick="closeModal('modal-detail-organisasi'); openModal('modal-organisasi');" 
-                class="w-9 h-9 rounded-xl org-tactile-btn flex items-center justify-center font-bold cursor-pointer shrink-0" 
+                class="hidden md:flex w-9 h-9 rounded-xl org-tactile-btn items-center justify-center font-bold cursor-pointer shrink-0" 
                 title="Kembali ke Direktori Organisasi">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
         </button>
 
         <button type="button" onclick="closeModal('modal-detail-organisasi')" title="Tutup Jendela" aria-label="Tutup Jendela"
-                class="w-9 h-9 rounded-xl kesiswaan-close-btn flex items-center justify-center cursor-pointer shrink-0">
+                class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl kesiswaan-close-btn flex items-center justify-center cursor-pointer shrink-0">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
       </div>
     </div>
 
-    <!-- NOTIFIKASI MODE PENGELOLA -->
-    <div id="org-admin-banner" class="hidden px-4 py-1.5 bg-emerald-950/70 border-b border-emerald-500/30 text-emerald-950 text-[11px] font-bold flex items-center gap-2 shrink-0">
+    <!-- NOTIFIKASI MODE PENGELOLA (KHUSUS DESKTOP >= 1024px) -->
+    <div id="org-admin-banner" class="hidden lg:flex px-4 py-1.5 bg-emerald-950/70 border-b border-emerald-500/30 text-emerald-950 text-[11px] font-bold items-center gap-2 shrink-0">
       <svg class="w-4 h-4 shrink-0 text-emerald-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path stroke-linecap="round" stroke-linejoin="round" d="m9 12 2 2 4-4"/></svg>
       <span id="org-admin-banner-text">Mode Pengelola Aktif</span>
     </div>
 
-    <!-- 2. MINI GLASS DOCK PERSONIL (PEMBINA & KETUA) -->
-    <div id="container-pimpinan-org" class="bg-black/20 px-4 sm:px-6 py-2.5 sm:py-3 border-b border-white/10 grid grid-cols-1 sm:grid-cols-3 gap-2 shrink-0"></div>
+    <!-- UNIFIED SINGLE SCROLL (< 1024px) / FIXED DOCK + SCROLL PANE (>= 1024px) -->
+    <div id="detail-org-unified-body" class="flex-1 min-h-0 overflow-y-auto lg:overflow-hidden flex flex-col">
 
-    <!-- 3. SUBTAB ORGANISASI: 9 KOLOM PRESISI FULL-WIDTH SQUIRCLE (0 SCROLL DESKTOP) -->
-    <div class="px-4 sm:px-6 pt-2.5 pb-1 shrink-0 w-full">
+    <!-- 2. MINI GLASS DOCK PERSONIL (PEMBINA & KETUA) -->
+    <div id="container-pimpinan-org" class="bg-black/20 px-3 sm:px-6 py-2 sm:py-3 border-b border-white/10 grid grid-cols-1 sm:grid-cols-3 gap-2 shrink-0"></div>
+
+    <!-- 3. SUBTAB ORGANISASI: STICKY TOP DI MOBILE/TABLET + 9 KOLOM PRESISI FULL-WIDTH SQUIRCLE DI DESKTOP -->
+    <div id="org-subtab-sticky-wrap" class="px-3 sm:px-6 pt-2 pb-1.5 lg:pt-2.5 lg:pb-1 shrink-0 w-full sticky top-0 z-25 lg:static">
       <div id="org-subtab-bar" class="relative org-subtab-dock w-full p-1 rounded-2xl bg-slate-900/60 dark:bg-black/50 border border-white/10 shadow-inner flex lg:grid lg:grid-cols-9 items-center gap-1 overflow-x-auto lg:overflow-visible no-scrollbar">
         
         <button type="button" onclick="switchOrgTab('logo')" id="subtab-btn-logo" 
@@ -3546,8 +3585,8 @@
       </div>
     </div>
 
-    <!-- 4. AREA KONTEN (PRESISI TANPA RUANG KOSONG BERLEBIH) -->
-    <div class="px-4 pb-3.5 pt-2 sm:px-6 sm:pb-4 sm:pt-2.5 overflow-y-auto flex-1 min-h-0 text-sm flex flex-col">
+    <!-- 4. AREA KONTEN (SINGLE UNIFIED SCROLL DI HP / SCROLL MANDIRI DI DESKTOP) -->
+    <div id="detail-org-scroll-pane" class="px-3 pb-4 pt-2 sm:px-6 sm:pb-4 sm:pt-2.5 overflow-visible lg:overflow-y-auto lg:flex-1 lg:min-h-0 text-sm flex flex-col">
       <div id="content-tab-logo" class="tab-fade-in flex-1 flex flex-col"><div id="org-logo-content" class="flex-1 flex flex-col"></div></div>
       <div id="content-tab-sk" class="tab-fade-in flex-1" style="display: none;"><div id="org-sk-content"></div></div>
       <div id="content-tab-struktur" class="tab-fade-in flex-1" style="display: none;"><div id="org-struktur-content"></div></div>
@@ -3567,6 +3606,8 @@
       </div>
       <div id="content-tab-tracking" class="tab-fade-in flex-1" style="display: none;"><div id="org-tracking-content"></div></div>
     </div>
+
+    </div><!-- End #detail-org-unified-body -->
 
   </div>
 </div>
@@ -4787,8 +4828,8 @@
   </div>
 
   <!-- MODAL KACA KELOLA LOGO & TAUTAN WEB RESMI (KHUSUS SUPER ADMIN) -->
-  <div id="modal-branding-logos" class="app-modal" onclick="handleBackdropClick(event, 'modal-branding-logos')">
-    <div class="glass-panel bg-white/90 dark:bg-[#0C2A28]/95 w-full max-w-4xl max-h-[90vh] overflow-hidden flex flex-col rounded-[28px] border border-white/60 dark:border-emerald-200/20 shadow-2xl">
+  <div id="modal-branding-logos" class="app-modal pk-native-sheet-modal" onclick="handleBackdropClick(event, 'modal-branding-logos')">
+    <div class="pk-native-sheet-panel glass-panel bg-white/90 dark:bg-[#0C2A28]/95 w-full max-w-4xl h-[100dvh] sm:h-auto sm:max-h-[90vh] overflow-hidden flex flex-col rounded-none sm:rounded-[28px] border border-white/60 dark:border-emerald-200/20 shadow-2xl">
       <div class="bg-[#003332] text-white px-5 py-4 flex flex-wrap items-center justify-between gap-3 shrink-0 border-b border-white/15">
         <div class="min-w-0">
           <h3 class="font-extrabold text-sm sm:text-base text-white tracking-tight truncate">
@@ -4814,126 +4855,9 @@
   </div>
 
   <!-- ===================================================================== -->
-<!-- PATCH RESPONSIF HP BERSIH (ANTI-TUMPUK TAB & PENGHEMAT GPU SPEK RENDAH) -->
-<!-- ===================================================================== -->
-<style id="mobile-scroll-and-gpu-cooler">
-  .hidden:not([class*="sm:"]):not([class*="md:"]):not([class*="lg:"]),
-  #modal-karakter .hidden:not([class*="sm:"]):not([class*="md:"]):not([class*="lg:"]),
-  #modal-timeline .hidden:not([class*="sm:"]):not([class*="md:"]):not([class*="lg:"]),
-  #modal-organisasi .hidden:not([class*="sm:"]):not([class*="md:"]):not([class*="lg:"]),
-  #modal-surat .hidden:not([class*="sm:"]):not([class*="md:"]):not([class*="lg:"]) {
-    display: none !important;
-  }
-
-  @media (max-width: 1023px) {
-    /* Matikan SEMUA efek Gaussian Blur & animasi kilau konstan di HP/Tablet */
-    body > div > .glass-panel,
-    body > div > header.glass-panel,
-    .bento-compact-card,
-    .acrylic-fluent-glass,
-    .fluent-glass-card,
-    .vip-personil-card,
-    .acrylic-org-card,
-    .profile-screenshot-card,
-    .app-modal,
-    #modal-detail-organisasi > div {
-      backdrop-filter: none !important;
-      -webkit-backdrop-filter: none !important;
-    }
-
-    .shine-logo-wrapper::after,
-    .animate-ping,
-    .animate-bounce {
-      animation: none !important;
-      display: none !important;
-    }
-
-    body > div > .glass-panel,
-    body > div > header.glass-panel {
-      background: rgba(214, 232, 229, 0.86) !important;
-    }
-    html.dark body > div > .glass-panel,
-    html.dark body > div > header.glass-panel {
-      background: rgba(10, 34, 32, 0.90) !important;
-    }
-    .bento-compact-card {
-      background: rgba(227, 241, 239, 0.84) !important;
-    }
-    html.dark .bento-compact-card {
-      background: rgba(15, 46, 43, 0.88) !important;
-    }
-
-    svg circle,
-    svg path {
-      filter: none !important;
-    }
-
-    .app-modal:not(.hidden) {
-      padding: 10px !important;
-      align-items: center !important;
-      justify-content: center !important;
-    }
-
-    #modal-karakter > div,
-    #modal-timeline > div {
-      display: block !important;
-      width: 100% !important;
-      max-height: 90vh !important;
-      height: auto !important;
-      overflow-y: auto !important;
-      overflow-x: hidden !important;
-      -webkit-overflow-scrolling: touch !important;
-      position: relative !important;
-      margin: auto !important;
-    }
-
-    #modal-karakter > div > div:not(:first-child) div:not(.hidden),
-    #modal-timeline > div > div:not(:first-child) div:not(.hidden) {
-      max-height: none !important;
-      height: auto !important;
-    }
-
-    #modal-karakter > div > div:nth-child(n+3) .grid:not(.hidden) {
-      display: flex !important;
-      flex-direction: column !important;
-      gap: 12px !important;
-      height: auto !important;
-      max-height: none !important;
-      overflow: visible !important;
-    }
-
-    #modal-karakter > div > div:nth-child(n+3) [class*="col-span-"]:not(.hidden) {
-      width: 100% !important;
-      height: auto !important;
-      max-height: none !important;
-      position: relative !important;
-      overflow: visible !important;
-    }
-
-    #modal-karakter > div > div:nth-child(2) > div {
-      display: grid !important;
-      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      gap: 8px !important;
-    }
-
-    #modal-karakter > div > div:first-child,
-    #modal-timeline > div > div:first-child {
-      position: relative !important;
-      padding-right: 48px !important;
-    }
-    #modal-karakter button[onclick*="closeModal('modal-karakter')"],
-    #modal-timeline button[onclick*="closeModal('modal-timeline')"] {
-      position: absolute !important;
-      top: 14px !important;
-      right: 14px !important;
-      z-index: 50 !important;
-      margin: 0 !important;
-    }
-  }
-
-    /* ===================================================== */
-    /* HERO BANNER 3-MODE TRANSISI MACOS */
-    /* ===================================================== */
+  <!-- ANIMASI TRANSISI HERO BANNER 3-MODE (DIKELOLA MODULAR mobileNative.css) -->
+  <!-- ===================================================================== -->
+  <style id="hero-three-mode-styles">
     .hero-layer {
       transition: opacity 0.48s var(--mac-spring), transform 0.48s var(--mac-spring);
     }
