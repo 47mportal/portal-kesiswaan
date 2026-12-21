@@ -1,0 +1,21 @@
+<svg viewBox="0 0 512 512" width="512" height="512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="pkCeladonBg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#e8f3f0"/>
+      <stop offset="60%" stop-color="#d5e6e4"/>
+      <stop offset="100%" stop-color="#b5cacb"/>
+    </radialGradient>
+    <linearGradient id="pkPineMetal" x1="0" y1="120" x2="0" y2="325" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1b5e5a"/>
+      <stop offset="100%" stop-color="#002625"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="110" fill="url(#pkCeladonBg)"/>
+  <rect x="10" y="10" width="492" height="492" rx="102" stroke="#ffffff" stroke-opacity="0.85" stroke-width="4"/>
+  <g fill="url(#pkPineMetal)">
+    <path d="M 48 318 V 128 H 114 L 154 222 L 194 128 H 254 V 318 H 200 V 208 L 166 286 H 142 L 108 208 V 318 H 48 Z"/>
+    <path d="M 258 318 V 128 H 318 L 358 222 L 398 128 H 464 V 318 H 404 V 208 L 370 286 H 346 L 312 208 V 318 H 258 Z"/>
+  </g>
+  <text x="256" y="308" text-anchor="middle" fill="#ffffff" stroke="#002221" stroke-width="18" stroke-linejoin="round" paint-order="stroke fill" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="168" transform="scale(1.12, 1)" transform-origin="256 245">2</text>
+  <text x="256" y="396" text-anchor="middle" fill="#003332" font-family="Arial Black, sans-serif" font-weight="900" font-size="52" letter-spacing="3.5">KESISWAAN</text>
+</svg>

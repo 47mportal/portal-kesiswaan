@@ -8,6 +8,11 @@
   <meta name="theme-color" content="#0D2E2C" media="(prefers-color-scheme: dark)">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Portal Kesiswaan">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icons/icon-m2m.svg">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -260,12 +265,12 @@
     }
 
   </style>
-  <script type="module" crossorigin src="./assets/index-BSv7ZN5M.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Dt3R5CiX.css">
+  <script type="module" crossorigin src="./assets/index-9lrBJbJ9.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CMfQbXTI.css">
 </head>
 <body class="p-3 sm:p-5 lg:p-6 flex flex-col items-center">
 
-  <div id="portal-page-shell" class="max-w-[1240px] w-full mx-auto space-y-3.5">
+  <div id="portal-page-shell" class="max-w-[1240px] w-full mx-auto space-y-3.5 pb-20 md:pb-0">
 
     <!-- ===================================================== -->
     <!-- 1. MINIMALIST FLOATING TOP NAVBAR                     -->
@@ -1674,7 +1679,7 @@
 </div>
 
 <!-- MODAL UNGGAH / GANTI DOKUMEN PROGRAM KERJA KESISWAAN -->
-<div id="modal-upload-proker-kesiswaan" class="app-modal" onclick="handleBackdropClick(event, 'modal-upload-proker-kesiswaan')">
+<div id="modal-upload-proker-kesiswaan" class="app-modal pk-bottom-sheet-modal" onclick="handleBackdropClick(event, 'modal-upload-proker-kesiswaan')">
   <div class="glass-panel bg-white dark:bg-[#13221b] w-full max-w-sm p-6 space-y-4 shadow-2xl rounded-3xl border border-white/60">
     <div class="flex items-center justify-between pb-2 border-b border-slate-200 dark:border-slate-700">
       <div>
@@ -2223,6 +2228,11 @@
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 3v5h5"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path stroke-linecap="round" stroke-linejoin="round" d="M16 16h5v5"/></svg>
           </button>
         </div>
+
+        <span id="tpk-admin-mobile-pill" class="hidden lg:hidden h-7 px-2.5 rounded-lg bg-emerald-700/15 text-emerald-900 dark:text-emerald-200 text-[10px] font-bold items-center gap-1 shrink-0">
+          <svg class="w-3 h-3 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path stroke-linecap="round" stroke-linejoin="round" d="m9 12 2 2 4-4"/></svg>
+          <span>Mode Edit</span>
+        </span>
       </div>
 
       <button type="button" onclick="closeModal('modal-karakter')" title="Tutup Jendela" aria-label="Tutup Jendela"
@@ -2231,8 +2241,8 @@
       </button>
     </div>
 
-    <!-- BANNER MODE ADMIN TPK -->
-    <div id="tpk-admin-banner" class="hidden px-4 py-1.5 border-b border-emerald-700/30 text-black text-[11px] font-bold flex items-center gap-2 shrink-0">
+    <!-- BANNER MODE ADMIN TPK (KHUSUS DESKTOP >= 1024px) -->
+    <div id="tpk-admin-banner" class="hidden lg:flex px-4 py-1.5 border-b border-emerald-700/30 text-black text-[11px] font-bold items-center gap-2 shrink-0">
       <svg class="w-4 h-4 shrink-0 text-emerald-800" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path stroke-linecap="round" stroke-linejoin="round" d="m9 12 2 2 4-4"/></svg>
       <span id="tpk-admin-banner-text">Mode Pengelola TPK Aktif</span>
     </div>
@@ -2312,8 +2322,8 @@
     <div class="p-4 sm:p-5 overflow-y-auto flex-1 min-h-0 text-sm flex flex-col">
       
       <!-- TAB 1: LOGO TPK -->
-      <div id="tpk-tab-content-logo" class="flex flex-col flex-1 min-h-0">
-        <div id="tpk-logo-view" class="flex-1 flex flex-col min-h-0"></div>
+      <div id="tpk-tab-content-logo" class="flex flex-col h-auto overflow-visible lg:flex-1 lg:min-h-0">
+        <div id="tpk-logo-view" class="h-auto overflow-visible flex flex-col lg:flex-1 lg:h-full lg:min-h-0"></div>
       </div>
 
       <!-- TAB 2: SK TUGAS -->
@@ -2523,7 +2533,7 @@
 <!-- ===================================================== -->
 
 <!-- 1. MODAL GANTI LOGO TPK -->
-<div id="modal-ganti-logo-tpk" class="app-modal" onclick="handleBackdropClick(event, 'modal-ganti-logo-tpk')">
+<div id="modal-ganti-logo-tpk" class="app-modal pk-bottom-sheet-modal" onclick="handleBackdropClick(event, 'modal-ganti-logo-tpk')">
   <div class="glass-panel bg-white dark:bg-[#13221b] w-full max-w-sm p-6 space-y-4 shadow-2xl">
     <div class="flex items-center justify-between pb-2 border-b dark:border-slate-800">
       <h3 class="font-extrabold text-sm text-slate-900 dark:text-white">Perbarui Lambang Resmi TPK</h3>
@@ -2542,7 +2552,7 @@
 </div>
 
 <!-- 2. MODAL UNGGAH DOKUMEN UNIVERSAL TPK -->
-<div id="modal-upload-doctpk" class="app-modal" onclick="handleBackdropClick(event, 'modal-upload-doctpk')">
+<div id="modal-upload-doctpk" class="app-modal pk-bottom-sheet-modal" onclick="handleBackdropClick(event, 'modal-upload-doctpk')">
   <div class="glass-panel bg-white dark:bg-[#13221b] w-full max-w-sm p-6 space-y-4 shadow-2xl">
     <div class="flex items-center justify-between pb-2 border-b dark:border-slate-800">
       <h3 id="judul-modal-doctpk" class="font-extrabold text-sm text-slate-900 dark:text-white">Unggah Dokumen TPK</h3>
@@ -2563,7 +2573,7 @@
 </div>
 
 <!-- 3. MODAL UNGGAH OFFICIAL DOC TPK -->
-<div id="modal-upload-official-doc-tpk" class="app-modal" onclick="handleBackdropClick(event, 'modal-upload-official-doc-tpk')">
+<div id="modal-upload-official-doc-tpk" class="app-modal pk-bottom-sheet-modal" onclick="handleBackdropClick(event, 'modal-upload-official-doc-tpk')">
   <div class="glass-panel bg-white dark:bg-[#13221b] w-full max-w-sm p-6 space-y-4 shadow-2xl">
     <div class="flex items-center justify-between pb-2 border-b dark:border-slate-800">
       <h3 id="modal-tpk-doc-title" class="font-extrabold text-sm text-slate-900 dark:text-white">Unggah Dokumen Resmi TPK</h3>
@@ -2584,7 +2594,7 @@
 </div>
 
 <!-- 4. MODAL BUAT FOLDER DOKUMENTASI TPK -->
-<div id="modal-create-folder-tpk" class="app-modal" onclick="handleBackdropClick(event, 'modal-create-folder-tpk')">
+<div id="modal-create-folder-tpk" class="app-modal pk-bottom-sheet-modal" onclick="handleBackdropClick(event, 'modal-create-folder-tpk')">
   <div class="glass-panel bg-white dark:bg-[#13221b] w-full max-w-sm p-6 space-y-4 shadow-2xl">
     <div class="flex items-center justify-between pb-2 border-b dark:border-slate-800">
       <h3 class="font-extrabold text-sm text-slate-900 dark:text-white">Buat Folder Kegiatan TPK</h3>
@@ -2603,7 +2613,7 @@
 </div>
 
 <!-- 5. MODAL UNGGAH FOTO/VIDEO DOKUMENTASI TPK -->
-<div id="modal-upload-tpk-dok" class="app-modal" onclick="handleBackdropClick(event, 'modal-upload-tpk-dok')">
+<div id="modal-upload-tpk-dok" class="app-modal pk-bottom-sheet-modal" onclick="handleBackdropClick(event, 'modal-upload-tpk-dok')">
   <div class="glass-panel bg-white dark:bg-[#13221b] w-full max-w-md p-6 space-y-4 shadow-2xl">
     <div class="flex items-center justify-between pb-2 border-b dark:border-slate-800">
       <div>
@@ -2626,7 +2636,7 @@
 </div>
 
 <!-- 6. MODAL FORM LAPORAN MINGGUAN TPK -->
-<div id="modal-tpk-form-laporan" class="app-modal" onclick="if(event.target === this) closeModalTPKLaporanSafely()">
+<div id="modal-tpk-form-laporan" class="app-modal pk-bottom-sheet-modal" onclick="if(event.target === this) closeModalTPKLaporanSafely()">
   <div class="w-full max-w-xl p-5 sm:p-6 space-y-4 shadow-2xl max-h-[92vh] overflow-y-auto rounded-[28px] border border-slate-300 dark:border-emerald-200/20 bg-[#f8fafc] text-[#000000] dark:bg-[#0C2A28] dark:text-[#F0FDF9]">
     <div class="flex items-center justify-between pb-2.5 border-b border-slate-300">
       <div>
@@ -3089,7 +3099,7 @@
 </div>
 
 <!-- MODAL BUAT FOLDER TIMELINE KESISWAAN -->
-<div id="modal-timeline-create-folder" class="app-modal" onclick="handleBackdropClick(event, 'modal-timeline-create-folder')">
+<div id="modal-timeline-create-folder" class="app-modal pk-bottom-sheet-modal" onclick="handleBackdropClick(event, 'modal-timeline-create-folder')">
   <div class="glass-panel bg-white dark:bg-[#13221b] w-full max-w-sm p-6 space-y-4 shadow-2xl">
     <div class="flex items-center justify-between pb-2 border-b dark:border-slate-800">
       <h3 id="modal-timeline-folder-title" class="font-extrabold text-sm text-slate-900 dark:text-white">Buat Folder Rapat / Kegiatan</h3>
@@ -3110,7 +3120,7 @@
 </div>
 
 <!-- MODAL UNGGAH BERKAS TIMELINE (PDF / FOTO & VIDEO) -->
-<div id="modal-timeline-upload" class="app-modal" onclick="handleBackdropClick(event, 'modal-timeline-upload')">
+<div id="modal-timeline-upload" class="app-modal pk-bottom-sheet-modal" onclick="handleBackdropClick(event, 'modal-timeline-upload')">
   <div class="glass-panel bg-white dark:bg-[#13221b] w-full max-w-md p-6 space-y-4 shadow-2xl">
     <div class="flex items-center justify-between pb-2 border-b dark:border-slate-800">
       <div>
@@ -3447,7 +3457,7 @@
 <!-- ===================================================== -->
 <!-- 2. MODAL DETAIL ORGANISASI (PRO DASHBOARD)            -->
 <!-- ===================================================== -->
-<div id="modal-detail-organisasi" class="app-modal pk-native-sheet-modal" onclick="handleBackdropClick(event, 'modal-detail-organisasi')">
+<div id="modal-detail-organisasi" class="app-modal pk-native-sheet-modal pk-drilldown-modal" onclick="handleBackdropClick(event, 'modal-detail-organisasi')">
   <div class="pk-native-sheet-panel w-full max-w-5xl h-[100dvh] sm:h-[92vh] overflow-hidden flex flex-col rounded-none sm:rounded-3xl shadow-2xl relative">
 
     <!-- 1. HEADER DETAIL ORGANISASI: ANTI-TUMPUK (BARIS 1: BACK + LOGO + NAMA + CLOSE | BARIS 2 HP: PERIODE + SYNC + MODE EDIT) -->
@@ -3722,7 +3732,7 @@
 <!-- ===================================================== -->
 <!-- 4. SUB-MODAL UNGGAH DOKUMEN, FOLDER, LOGO & PRESTASI  -->
 <!-- ===================================================== -->
-<div id="modal-upload-official-doc" class="app-modal" onclick="handleBackdropClick(event, 'modal-upload-official-doc')">
+<div id="modal-upload-official-doc" class="app-modal pk-bottom-sheet-modal" onclick="handleBackdropClick(event, 'modal-upload-official-doc')">
   <div class="glass-panel bg-white dark:bg-[#13221b] w-full max-w-sm p-6 space-y-4 shadow-2xl">
     <div class="flex items-center justify-between pb-2 border-b dark:border-slate-800">
       <div>
@@ -3757,7 +3767,7 @@
   </div>
 </div>
 
-<div id="modal-create-folder" class="app-modal" onclick="handleBackdropClick(event, 'modal-create-folder')">
+<div id="modal-create-folder" class="app-modal pk-bottom-sheet-modal" onclick="handleBackdropClick(event, 'modal-create-folder')">
   <div class="glass-panel bg-white dark:bg-[#13221b] w-full max-w-sm p-6 space-y-4 shadow-2xl">
     <div class="flex items-center justify-between pb-2 border-b dark:border-slate-800">
       <h3 id="modal-create-folder-title" class="font-extrabold text-sm text-slate-900 dark:text-white">Buat Folder Baru</h3>
@@ -3775,7 +3785,7 @@
   </div>
 </div>
 
-<div id="modal-upload-org" class="app-modal" onclick="handleBackdropClick(event, 'modal-upload-org')">
+<div id="modal-upload-org" class="app-modal pk-bottom-sheet-modal" onclick="handleBackdropClick(event, 'modal-upload-org')">
   <div class="glass-panel bg-white dark:bg-[#13221b] w-full max-w-md p-6 space-y-4 shadow-2xl">
     <div class="flex items-center justify-between pb-2 border-b dark:border-slate-800">
       <div>
@@ -3818,7 +3828,7 @@
   </div>
 </div>
 
-<div id="modal-ganti-logo" class="app-modal" onclick="handleBackdropClick(event, 'modal-ganti-logo')">
+<div id="modal-ganti-logo" class="app-modal pk-bottom-sheet-modal" onclick="handleBackdropClick(event, 'modal-ganti-logo')">
   <div class="glass-panel bg-white dark:bg-[#13221b] w-full max-w-sm p-6 space-y-4 shadow-2xl">
     <div class="flex items-center justify-between pb-2 border-b dark:border-slate-800">
       <h3 class="font-extrabold text-sm text-slate-900 dark:text-white">Perbarui Logo Organisasi</h3>
@@ -3836,7 +3846,7 @@
   </div>
 </div>
 
-<div id="modal-ganti-foto-pimpinan" class="app-modal hidden items-center justify-center p-4" onclick="handleBackdropClick(event, 'modal-ganti-foto-pimpinan')">
+<div id="modal-ganti-foto-pimpinan" class="app-modal pk-bottom-sheet-modal hidden items-center justify-center p-4" onclick="handleBackdropClick(event, 'modal-ganti-foto-pimpinan')">
   <div class="bg-white dark:bg-slate-800 rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-200 dark:border-slate-700 space-y-4">
     <div class="flex items-center justify-between border-b dark:border-slate-700 pb-3">
       <div>
@@ -3866,7 +3876,7 @@
   </div>
 </div>
 
-<div id="modal-form-prestasi" class="app-modal hidden items-center justify-center p-4" style="z-index: 999999;" onclick="if(event.target === this) closeModal('modal-form-prestasi')">
+<div id="modal-form-prestasi" class="app-modal pk-bottom-sheet-modal hidden items-center justify-center p-4" style="z-index: 999999;" onclick="if(event.target === this) closeModal('modal-form-prestasi')">
   <div class="bg-white dark:bg-slate-800 rounded-3xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 dark:border-slate-700 space-y-4" onclick="event.stopPropagation()">
     <div class="flex items-center justify-between border-b dark:border-slate-700 pb-3">
       <h4 id="modal-prestasi-title-form" class="font-extrabold text-base text-slate-900 dark:text-white">Tambah Catatan Prestasi</h4>
@@ -3990,7 +4000,7 @@
   </div>
 
 <!-- MODAL FORM ABSENSI PIKET GURU (SOLID TERANG & RAMAH MATA GURU SENIOR) -->
-  <div id="modal-piket" class="app-modal" onclick="handleBackdropClick(event, 'modal-piket')"
+  <div id="modal-piket" class="app-modal pk-bottom-sheet-modal" onclick="handleBackdropClick(event, 'modal-piket')"
        style="backdrop-filter: none !important; -webkit-backdrop-filter: none !important;">
     <div class="w-full max-w-2xl overflow-hidden flex flex-col max-h-[92vh] bg-[#ffffff] text-[#0f172a] border border-[#cbd5e1] rounded-2xl shadow-2xl">
       <div class="bg-[#063b35] text-white px-6 py-4 flex items-center justify-between shrink-0 border-b border-[#042824]">
@@ -4088,7 +4098,7 @@
   <!-- ======================================================================= -->
   <!-- MODAL LAYANAN PERIZINAN MADRASAH (CLEAN ARCUI / MACOS SINGLE VIEW)      -->
   <!-- ======================================================================= -->
-  <div id="modal-surat" class="app-modal" onclick="handleBackdropClick(event, 'modal-surat')">
+  <div id="modal-surat" class="app-modal pk-bottom-sheet-modal" onclick="handleBackdropClick(event, 'modal-surat')">
     <div class="w-full max-w-xl overflow-hidden flex flex-col max-h-[92vh] bg-white/95 dark:bg-[#0d1b1a]/95 text-[#0f172a] dark:text-white rounded-[28px] border border-white/80 dark:border-white/15 shadow-2xl">
 
       <!-- 1. HEADER SUPER BERSIH -->
@@ -4563,7 +4573,7 @@
 <!-- MESIN SINKRONISASI LIVE BOARDING PASS (0ms TANPA BEBAN CPU) -->
 
   <!-- MODAL LOGIN -->
-  <div id="modal-login" class="app-modal" onclick="handleBackdropClick(event, 'modal-login')">
+  <div id="modal-login" class="app-modal pk-bottom-sheet-modal" onclick="handleBackdropClick(event, 'modal-login')">
     <div class="glass-panel bg-white dark:bg-[#13221b] w-full max-w-sm p-6 space-y-4 shadow-2xl">
       <div class="flex items-center justify-between pb-2 border-b dark:border-slate-800">
         <h3 class="font-extrabold text-base text-slate-900 dark:text-white">Login Admin Terpadu</h3>

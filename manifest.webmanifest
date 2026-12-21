@@ -1,0 +1,32 @@
+{
+  "name": "Portal Kesiswaan — MAN 2 Kota Makassar",
+  "short_name": "Kesiswaan M2M",
+  "description": "Portal Digital Bidang Kesiswaan MAN 2 Kota Makassar: Presensi Piket, Perizinan E-Surat, Organisasi, Timeline & Tim Pengawal Karakter.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#C6D7D5",
+  "theme_color": "#072624",
+  "lang": "id-ID",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-m2m.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
