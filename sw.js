@@ -1,12 +1,20 @@
-// Minimal PWA Service Worker — Strict Network-Only for APIs & Google Media
-const SW_VERSION = 'pk-pwa-v2';
+// Minimal PWA Service Worker v3 — Strict Network-Only for HTML, Manifest, APIs & Google Media
+const SW_VERSION = 'v3';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(self.skipWaiting());
 });
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil(self.clients.claim());
+  event.waitUntil(
+    (async () => {
+      if (typeof caches !== 'undefined') {
+        const keys = await caches.keys();
+        await Promise.all(keys.map((k) => caches.delete(k)));
+      }
+      await self.clients.claim();
+    })()
+  );
 });
 
 self.addEventListener('fetch', (event) => {
@@ -22,9 +30,15 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // ATURAN KERAS: JANGAN pernah cache API GAS, Google Drive, Googleusercontent, atau media eksternal
   const host = url.hostname.toLowerCase();
+  const path = url.pathname.toLowerCase();
+
+  // ATURAN KERAS: JANGAN pernah cache HTML, manifest, API GAS, Google Drive, Googleusercontent, atau media eksternal
   if (
+    req.mode === 'navigate' ||
+    path.endsWith('/') ||
+    path.endsWith('index.html') ||
+    path.endsWith('manifest.webmanifest') ||
     host.includes('script.google.com') ||
     host.includes('script.googleusercontent.com') ||
     host.includes('googleusercontent.com') ||
@@ -34,6 +48,6 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Tetap biarkan browser mengambil ke jaringan (network-only) agar tidak pernah menyajikan data basi
+  // Biarkan seluruh request berjalan ke jaringan agar browser selalu memuat logo & versi terbaru
   return;
 });

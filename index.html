@@ -13,6 +13,48 @@
   <link rel="manifest" href="./manifest.webmanifest?v=2">
   <link rel="icon" type="image/png" href="./favicon.png?v=2">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=2">
+  <script>
+    if (typeof Promise !== 'undefined' && typeof Promise.withResolvers !== 'function') {
+      Promise.withResolvers = function () {
+        var resolve, reject;
+        var promise = new Promise(function (res, rej) { resolve = res; reject = rej; });
+        return { promise: promise, resolve: resolve, reject: reject };
+      };
+    }
+    (function () {
+      function pkForceRevealShell() {
+        try {
+          var docEl = document.documentElement;
+          docEl.classList.remove('pk-splash-pending', 'pk-splash-running');
+          var overlays = document.querySelectorAll('.pk-splash-overlay-root');
+          for (var i = 0; i < overlays.length; i++) {
+            if (overlays[i] && overlays[i].parentNode) overlays[i].parentNode.removeChild(overlays[i]);
+          }
+          var shell = document.getElementById('portal-page-shell');
+          if (shell) {
+            shell.classList.remove('pk-shell-hidden');
+            shell.style.opacity = '1';
+            shell.style.visibility = 'visible';
+            shell.style.transform = '';
+            shell.style.pointerEvents = '';
+          }
+          var hdrLogo = document.getElementById('header-portal-logo-wrap') || document.getElementById('topbarLogoBox');
+          if (hdrLogo) {
+            hdrLogo.style.visibility = 'visible';
+            hdrLogo.style.opacity = '1';
+          }
+        } catch (e) {}
+      }
+      window.__pkBootWatchdogTimer = setTimeout(function () {
+        if (!window.__pkSplashDone) {
+          pkForceRevealShell();
+        }
+      }, 4200);
+      window.addEventListener('error', function () {
+        if (!window.__pkSplashDone) pkForceRevealShell();
+      }, true);
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -265,8 +307,8 @@
     }
 
   </style>
-  <script type="module" crossorigin src="./assets/index-BJ1LJ1BS.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DZ_MiKeN.css">
+  <script type="module" crossorigin src="./assets/index-COA6OxDF.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CncatN0n.css">
 </head>
 <body class="p-3 sm:p-5 lg:p-6 flex flex-col items-center">
 
@@ -389,7 +431,7 @@
     <!-- 2. HERO BANNER 3-MODE: PARTIKEL, JAM 3D SHOLAT & FOTO -->
     <!-- ===================================================== -->
     <div id="home-hero-card" class="p-1.5 sm:p-2 rounded-[26px] sm:rounded-[30px] bg-white/25 dark:bg-white/5  border border-white/55 dark:border-white/15 shadow-[0_22px_48px_-12px_rgba(0,51,50,0.32)]">
-      <div id="hero-banner-stage" class="relative w-full min-h-[210px] h-[220px] sm:h-[310px] md:h-[330px] overflow-hidden rounded-[20px] sm:rounded-[24px] bg-gradient-to-b from-[#031514] via-[#05201E] to-[#072C29] select-none transition-[height,min-height] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]">
+      <div id="hero-banner-stage" class="relative w-full h-[216px] min-h-[216px] max-h-[216px] sm:h-[310px] md:h-[330px] sm:min-h-[310px] sm:max-h-none overflow-hidden rounded-[20px] sm:rounded-[24px] bg-gradient-to-b from-[#031514] via-[#05201E] to-[#072C29] select-none flex items-center justify-center transition-[height,min-height] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]">
         <!-- Ambient Radial Glow Halus -->
         <div class="absolute inset-0 pointer-events-none z-0 bg-[radial-gradient(ellipse_75%_65%_at_50%_45%,rgba(20,184,166,0.16)_0%,rgba(6,46,43,0.08)_55%,transparent_100%)]"></div>
 
@@ -402,10 +444,10 @@
         </div>
 
         <!-- TAMPILAN 2: WIDGET JAM ANALOG 3D + KALENDER 1 MINGGU ALA MACOS -->
-        <div id="hero-clock-layer" class="hero-layer hero-layer-hidden absolute inset-0 z-10 flex items-center justify-center px-3 sm:px-6 pt-12 pb-12 sm:pt-10 sm:pb-10 overflow-hidden">
-          <div class="hero-pine-clock-widget max-w-[540px] w-full rounded-[28px] p-4 sm:p-5 flex flex-col sm:flex-row items-center gap-4 sm:gap-6 relative overflow-hidden">
+        <div id="hero-clock-layer" class="hero-layer hero-layer-hidden absolute inset-0 z-10 flex items-center justify-center px-2 sm:px-6 pt-3 pb-3 sm:pt-10 sm:pb-10 overflow-hidden">
+          <div class="hero-pine-clock-widget w-[95%] max-w-[348px] sm:max-w-[540px] sm:w-full rounded-[20px] sm:rounded-[28px] px-2.5 py-2.5 sm:p-5 flex flex-row items-center gap-2.5 sm:gap-6 relative overflow-hidden">
             <!-- Sisi Kiri: Jam Analog Real-Time WITA -->
-            <div class="hero-analog-bezel w-[116px] h-[116px] sm:w-[132px] sm:h-[132px] rounded-full p-2 sm:p-2.5 flex items-center justify-center shrink-0 relative">
+            <div class="hero-analog-bezel w-[74px] h-[74px] p-1 sm:w-[132px] sm:h-[132px] sm:p-2.5 rounded-full flex items-center justify-center shrink-0 relative">
               <div class="hero-analog-dial w-full h-full rounded-full relative overflow-hidden flex items-center justify-center">
                 <svg id="hero-analog-clock-svg" class="w-full h-full" viewBox="0 0 120 120" aria-label="Jam Analog Real-Time WITA">
                   <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(5,32,30,0.08)" stroke-width="0.9" />
@@ -428,18 +470,19 @@
             </div>
 
             <!-- Sisi Kanan: Info Hari, Tanggal & Deretan Kalender 1 Minggu ala macOS -->
-            <div class="flex-1 w-full min-w-0 text-center sm:text-left">
-              <div class="flex items-center justify-center sm:justify-between gap-2">
-                <span id="hero-analog-day" class="text-xs sm:text-sm font-semibold text-emerald-200/90 tracking-wide">Memuat...</span>
-                <span class="text-[10px] font-bold px-2 py-0.5 rounded-md bg-white/10 text-emerald-200 border border-white/15 tracking-wider">WITA</span>
+            <div class="flex-1 w-full min-w-0 text-left">
+              <div class="flex items-center justify-between gap-1.5 sm:gap-2">
+                <span id="hero-analog-day" class="hidden sm:inline text-sm font-semibold text-emerald-200/90 tracking-wide truncate">Memuat...</span>
+                <span id="hero-analog-date-mobile-inline" class="sm:hidden text-[12.5px] min-[390px]:text-[13.5px] font-extrabold text-white tracking-tight leading-tight truncate">-</span>
+                <span class="text-[9.5px] sm:text-[10px] font-bold px-1.5 sm:px-2 py-0.5 rounded-md bg-white/10 text-emerald-200 border border-white/15 tracking-wider shrink-0">WITA</span>
               </div>
-              <div id="hero-analog-date" class="text-xl sm:text-[26px] md:text-[28px] font-extrabold text-white tracking-tight leading-tight mt-0.5 truncate">
+              <div id="hero-analog-date" class="hidden sm:block text-[26px] md:text-[28px] font-extrabold text-white tracking-tight leading-tight mt-0.5 truncate">
                 -
               </div>
 
-              <div class="h-px w-full bg-white/18 my-2.5 sm:my-3"></div>
+              <div class="h-px w-full bg-white/18 my-1.5 sm:my-3"></div>
 
-              <div id="hero-week-calendar" class="grid grid-cols-7 gap-1 text-center"></div>
+              <div id="hero-week-calendar" class="grid grid-cols-7 gap-0.5 sm:gap-1 text-center"></div>
             </div>
           </div>
         </div>
@@ -462,7 +505,7 @@
           <div class="relative group">
             <a id="hero-portal-link-m2m" data-magnetic="1" href="https://man2kotamakassar.sch.id/" target="_blank" rel="noopener noreferrer"
                aria-label="Website Resmi MAN 2 Kota Makassar"
-               class="w-7 h-7 sm:w-9 sm:h-9 p-0 rounded-lg sm:rounded-xl bg-black/40 hover:bg-black/60 border border-white/25 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-300 shadow-md hover:scale-105 active:scale-95 overflow-hidden">
+               class="w-7 h-7 sm:w-10 sm:h-10 p-0.5 sm:p-1 rounded-[9px] sm:rounded-xl bg-white/14 sm:bg-white/12 hover:bg-white/22 border border-white/25 sm:border-white/24 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-300 shadow-md hover:scale-105 active:scale-95 overflow-hidden">
               <svg id="hero-portal-svg-m2m" class="w-[18px] h-[18px] sm:w-6 sm:h-6 shrink-0 object-contain drop-shadow-xs" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <defs>
                   <linearGradient id="m2mGold" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
@@ -490,7 +533,7 @@
                 <path d="M52 24C55 33 49 41 40 41C36 41 35 37 39 36C45 35 50 31 52 24Z" fill="url(#m2mGreen)" stroke="url(#m2mGold)" stroke-width="1.2"/>
                 <path d="M48 39C45 43 40 45 35 51C34 46 36 42 41 40" fill="url(#m2mGreen)" stroke="url(#m2mGold)" stroke-width="1.2"/>
               </svg>
-              <img id="hero-portal-img-m2m" referrerpolicy="no-referrer" alt="Logo M2M" class="hidden w-full h-full object-cover object-center block" />
+              <img id="hero-portal-img-m2m" referrerpolicy="no-referrer" alt="Logo M2M" class="hidden w-full h-full object-contain rounded-[7px] sm:rounded-lg block" />
             </a>
             <div id="hero-portal-tooltip-m2m" class="pointer-events-none opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 translate-y-1 group-hover:translate-y-0 transition-[transform,opacity,background-color,border-color] duration-200 absolute left-0 top-full mt-2 px-2.5 py-1 rounded-lg bg-[#002221]/92  border border-white/25 text-white text-[10px] sm:text-[11px] font-bold whitespace-nowrap shadow-lg z-40">
               Website Resmi MAN 2 Kota Makassar
@@ -501,7 +544,7 @@
           <div class="relative group">
             <a id="hero-portal-link-lms" data-magnetic="1" href="https://lms.man2kotamakassar.sch.id/login" target="_blank" rel="noopener noreferrer"
                aria-label="LMS MAN 2 Kota Makassar"
-               class="w-7 h-7 sm:w-9 sm:h-9 p-0 rounded-lg sm:rounded-xl bg-black/40 hover:bg-black/60 border border-white/25 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-300 shadow-md hover:scale-105 active:scale-95 overflow-hidden">
+               class="w-7 h-7 sm:w-10 sm:h-10 p-0.5 sm:p-1 rounded-[9px] sm:rounded-xl bg-white/14 sm:bg-white/12 hover:bg-white/22 border border-white/25 sm:border-white/24 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-300 shadow-md hover:scale-105 active:scale-95 overflow-hidden">
               <svg id="hero-portal-svg-lms" class="w-[18px] h-[18px] sm:w-6 sm:h-6 shrink-0 object-contain drop-shadow-xs" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="32" cy="34" r="26" fill="#E8F5E9" stroke="#2ECC40" stroke-width="3.5"/>
                 <circle cx="32" cy="34" r="22.5" stroke="#1B5E20" stroke-width="1.2"/>
@@ -524,7 +567,7 @@
                 <rect x="13" y="44" width="38" height="14" rx="5" fill="#1C262B" stroke="#546E7A" stroke-width="1.2"/>
                 <text x="32" y="54.5" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="900" font-size="11.5" letter-spacing="0.5">LMS</text>
               </svg>
-              <img id="hero-portal-img-lms" referrerpolicy="no-referrer" alt="Logo LMS" class="hidden w-full h-full object-cover object-center block" />
+              <img id="hero-portal-img-lms" referrerpolicy="no-referrer" alt="Logo LMS" class="hidden w-full h-full object-contain rounded-[7px] sm:rounded-lg block" />
             </a>
             <div id="hero-portal-tooltip-lms" class="pointer-events-none opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 translate-y-1 group-hover:translate-y-0 transition-[transform,opacity,background-color,border-color] duration-200 absolute left-0 top-full mt-2 px-2.5 py-1 rounded-lg bg-[#002221]/92  border border-white/25 text-white text-[10px] sm:text-[11px] font-bold whitespace-nowrap shadow-lg z-40">
               LMS MAN 2 Kota Makassar
@@ -535,7 +578,7 @@
           <div class="relative group">
             <a id="hero-portal-link-sipakarmadu" data-magnetic="1" href="https://sipakarmadu.man2kotamakassar.sch.id/" target="_blank" rel="noopener noreferrer"
                aria-label="Sipakarmadu MAN 2 Kota Makassar"
-               class="w-7 h-7 sm:w-9 sm:h-9 p-0 rounded-lg sm:rounded-xl bg-black/40 hover:bg-black/60 border border-white/25 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-300 shadow-md hover:scale-105 active:scale-95 overflow-hidden">
+               class="w-7 h-7 sm:w-10 sm:h-10 p-0.5 sm:p-1 rounded-[9px] sm:rounded-xl bg-white/14 sm:bg-white/12 hover:bg-white/22 border border-white/25 sm:border-white/24 flex items-center justify-center transition-[transform,opacity,background-color,border-color] duration-300 shadow-md hover:scale-105 active:scale-95 overflow-hidden">
               <svg id="hero-portal-svg-sipakarmadu" class="w-[18px] h-[18px] sm:w-6 sm:h-6 shrink-0 object-contain drop-shadow-xs" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <defs>
                   <radialGradient id="spBg" cx="50%" cy="55%" r="50%">
@@ -559,7 +602,7 @@
                 <path d="M36 54C36 50.5 38 49 41 49.5V54H36Z" fill="#052E16"/>
                 <path d="M32 45.5C31.2 44.5 29.8 45 29.8 46.2C29.8 47.5 32 48.8 32 48.8C32 48.8 34.2 47.5 34.2 46.2C34.2 45 32.8 44.5 32 45.5Z" fill="#16A34A"/>
               </svg>
-              <img id="hero-portal-img-sipakarmadu" referrerpolicy="no-referrer" alt="Logo Sipakarmadu" class="hidden w-full h-full object-cover object-center block" />
+              <img id="hero-portal-img-sipakarmadu" referrerpolicy="no-referrer" alt="Logo Sipakarmadu" class="hidden w-full h-full object-contain rounded-[7px] sm:rounded-lg block" />
             </a>
             <div id="hero-portal-tooltip-sipakarmadu" class="pointer-events-none opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 translate-y-1 group-hover:translate-y-0 transition-[transform,opacity,background-color,border-color] duration-200 absolute left-0 top-full mt-2 px-2.5 py-1 rounded-lg bg-[#002221]/92  border border-white/25 text-white text-[10px] sm:text-[11px] font-bold whitespace-nowrap shadow-lg z-40">
               Sipakarmadu MAN 2 Kota Makassar
