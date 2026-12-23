@@ -322,8 +322,8 @@
     }
 
   </style>
-  <script type="module" crossorigin src="./assets/index-Dl2C3iWE.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CncatN0n.css">
+  <script type="module" crossorigin src="./assets/index-X79fXMAs.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DL5C2lvY.css">
 </head>
 <body class="p-3 sm:p-5 lg:p-6 flex flex-col items-center">
 
@@ -3113,9 +3113,9 @@
       </button>
     </div>
 
-    <!-- DOCK 2 SUBTAB MENU (LUCIDE VECTOR ICONS) -->
+    <!-- DOCK 3 SUBTAB MENU (LUCIDE VECTOR ICONS) -->
     <div class="px-3.5 sm:px-4 py-2.5 bg-white/35 dark:bg-black/15 border-b border-white/65 dark:border-white/10 shrink-0">
-      <div id="timeline-subtab-bar" class="relative grid grid-cols-2 gap-2.5">
+      <div id="timeline-subtab-bar" class="relative grid grid-cols-3 gap-2 sm:gap-2.5">
         <button type="button" onclick="switchTimelineTab('notulen')" id="timelinetab-btn-notulen"
                 class="tl-tactile-btn tl-tactile-btn-active py-2 px-3 rounded-xl font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 cursor-pointer truncate">
           <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -3133,10 +3133,19 @@
           </svg>
           <span>Dokumentasi Kegiatan</span>
         </button>
+        <button type="button" onclick="switchTimelineTab('laporan')" id="timelinetab-btn-laporan"
+                class="tl-tactile-btn py-2 px-3 rounded-xl font-bold text-xs sm:text-sm flex items-center justify-center gap-2 cursor-pointer truncate">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <rect width="8" height="4" x="8" y="2" rx="1" ry="1"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="m9 14 2 2 4-4"/>
+          </svg>
+          <span>Laporan Kegiatan</span>
+        </button>
       </div>
     </div>
 
-    <!-- KONTEN DUA TAB TIMELINE (SPASI ATAS & BAWAH RATA PRESISI, TANPA space-y-3 & pb-16) -->
+    <!-- KONTEN TIGA TAB TIMELINE (SPASI ATAS & BAWAH RATA PRESISI) -->
     <div class="p-3.5 sm:p-4 overflow-y-auto flex-1 min-h-0 text-sm">
       
       <!-- KONTEN TAB 1: NOTULEN RAPAT -->
@@ -3149,6 +3158,11 @@
       <div id="content-timeline-dokumentasi" class="tab-fade-in space-y-2.5" style="display: none;">
         <div id="timeline-dok-header"></div>
         <div id="timeline-dok-body"></div>
+      </div>
+
+      <!-- KONTEN TAB 3: LAPORAN KEGIATAN -->
+      <div id="content-timeline-laporan" class="tab-fade-in space-y-3" style="display: none;">
+        <div id="timeline-laporan-root"></div>
       </div>
 
     </div>
@@ -3333,6 +3347,7 @@
   }
 
   #org-list-grid > div img,
+  #org-list-grid .logo-3d-clean,
   #org-list-grid > div > div:first-child > div:first-child,
   #org-detail-view > div:first-child img,
   :is(#modal-organisasi, .app-modal[id*="org"]) [id*="logo"]:not(button[id^="subtab-btn-"]) {
@@ -3531,7 +3546,7 @@
         </button>
 
         <div id="detail-org-logo-container" onclick="openOrgLogoPreviewModal()" 
-             class="w-8 h-8 sm:w-10 sm:h-10 shrink-0 flex items-center justify-center text-[#003332] cursor-pointer hover:scale-105 transition" title="Logo Organisasi">
+             class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-transparent overflow-hidden shrink-0 flex items-center justify-center text-[#003332] cursor-pointer hover:scale-105 transition" title="Logo Organisasi">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><line x1="3" y1="22" x2="21" y2="22" stroke-linecap="round"/><line x1="6" y1="18" x2="6" y2="11" stroke-linecap="round"/><line x1="10" y1="18" x2="10" y2="11" stroke-linecap="round"/><line x1="14" y1="18" x2="14" y2="11" stroke-linecap="round"/><line x1="18" y1="18" x2="18" y2="11" stroke-linecap="round"/><polygon points="12 2 20 7 4 7" stroke-linejoin="round"/></svg>
         </div>
 
