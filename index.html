@@ -18,7 +18,7 @@
     })();
   </script>
   <title>Portal Kesiswaan - MAN 2 Kota Makassar</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#C6D7D5" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0D2E2C" media="(prefers-color-scheme: dark)">
   <meta name="mobile-web-app-capable" content="yes">
@@ -167,13 +167,22 @@
     /* 1. Gradasi Vertikal Murni Atas (#BDCDCF) ke Bawah (#003332) */
     html {
       background-color: #003332 !important;
+      width: 100%;
+      max-width: 100vw;
+      min-height: 100%;
+      overflow-x: hidden;
+      overflow-x: clip;
     }
     body {
       font-family: 'Plus Jakarta Sans', sans-serif !important;
       background: transparent !important;
       color: #002423;
+      width: 100%;
+      max-width: 100vw;
       min-height: 100vh;
+      min-height: 100dvh;
       overflow-x: hidden;
+      overflow-x: clip;
       position: relative;
     }
     body::before {
@@ -322,17 +331,17 @@
     }
 
   </style>
-  <script type="module" crossorigin src="./assets/index-CG6GQqUI.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CC99elpJ.css">
+  <script type="module" crossorigin src="./assets/index-Bo9zNYO5.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-SV_nimo3.css">
 </head>
-<body class="p-3 sm:p-5 lg:p-6 flex flex-col items-center">
+<body class="w-full min-h-dvh p-3 sm:p-5 lg:p-6 flex flex-col items-center overflow-x-clip">
 
-  <div id="portal-page-shell" class="max-w-[1240px] w-full mx-auto space-y-3.5 pb-20 md:pb-0">
+  <div id="portal-page-shell" class="max-w-7xl w-full min-w-0 mx-auto md:px-6 space-y-3.5 pb-24 md:pb-6 overflow-x-clip">
 
     <!-- ===================================================== -->
     <!-- 1. MINIMALIST FLOATING TOP NAVBAR                     -->
     <!-- ===================================================== -->
-    <header class="glass-panel glass-topbar rounded-2xl relative z-30 px-2 sm:px-5 py-2 sm:py-2.5 flex items-center justify-between gap-1 sm:gap-3">
+    <header class="glass-panel glass-topbar w-full min-w-0 rounded-2xl relative z-30 px-2 sm:px-5 py-2 sm:py-2.5 flex items-center justify-between gap-1 sm:gap-3">
       <div class="flex items-center gap-1.5 sm:gap-3 min-w-0">
         <div id="header-portal-logo-wrap" onclick="handleHeaderPortalLogoClick()" class="relative group w-6 h-6 min-[400px]:w-8 min-[400px]:h-8 sm:w-10 sm:h-10 rounded-xl p-0 bg-white/85 overflow-hidden shadow-md border border-white/55 shrink-0 flex items-center justify-center">
           <svg id="header-portal-logo-svg" viewBox="0 0 512 512" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -693,10 +702,10 @@
     <!-- ===================================================== -->
     <!-- 3. EMPAT MENU UTAMA (COMPACT BENTO PILLS)             -->
     <!-- ===================================================== -->
-    <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3 w-full min-w-0">
       
       <!-- Menu 1: Tentang Kesiswaan -->
-      <button type="button" id="home-bento-tentang" onclick="openModal('modal-tentang')" class="bento-compact-card liquid-glare-card p-3 sm:px-4 sm:py-3 rounded-[18px] sm:rounded-2xl text-left flex items-center justify-between gap-2.5 cursor-pointer group active:scale-[0.97]">
+      <button type="button" id="home-bento-tentang" onclick="openModal('modal-tentang')" class="bento-compact-card liquid-glare-card w-full min-w-0 overflow-hidden p-3 sm:px-4 sm:py-3 rounded-[18px] sm:rounded-2xl text-left flex items-center justify-between gap-2.5 cursor-pointer group active:scale-[0.97]">
         <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
           <div class="bento-icon w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#003332]/15 dark:bg-[#BDCDCF]/15 text-[#003332] dark:text-[#BDCDCF] border border-white/50 flex items-center justify-center text-base sm:text-lg shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">
             🏛️
@@ -710,7 +719,7 @@
       </button>
 
       <!-- Menu 2: Timeline Kesiswaan -->
-      <button type="button" id="home-bento-timeline" onclick="openModal('modal-timeline')" class="bento-compact-card liquid-glare-card p-3 sm:px-4 sm:py-3 rounded-[18px] sm:rounded-2xl text-left flex items-center justify-between gap-2.5 cursor-pointer group active:scale-[0.97]">
+      <button type="button" id="home-bento-timeline" onclick="openModal('modal-timeline')" class="bento-compact-card liquid-glare-card w-full min-w-0 overflow-hidden p-3 sm:px-4 sm:py-3 rounded-[18px] sm:rounded-2xl text-left flex items-center justify-between gap-2.5 cursor-pointer group active:scale-[0.97]">
         <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
           <div class="bento-icon w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#003332]/15 dark:bg-[#BDCDCF]/15 text-[#003332] dark:text-[#BDCDCF] border border-white/50 flex items-center justify-center text-base sm:text-lg shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">
             📅
@@ -724,7 +733,7 @@
       </button>
 
       <!-- Menu 3: Organisasi dan Ekskul -->
-      <button type="button" id="home-bento-organisasi" onclick="openModal('modal-organisasi')" class="bento-compact-card liquid-glare-card p-3 sm:px-4 sm:py-3 rounded-[18px] sm:rounded-2xl text-left flex items-center justify-between gap-2.5 cursor-pointer group active:scale-[0.97]">
+      <button type="button" id="home-bento-organisasi" onclick="openModal('modal-organisasi')" class="bento-compact-card liquid-glare-card w-full min-w-0 overflow-hidden p-3 sm:px-4 sm:py-3 rounded-[18px] sm:rounded-2xl text-left flex items-center justify-between gap-2.5 cursor-pointer group active:scale-[0.97]">
         <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
           <div class="bento-icon w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#003332]/15 dark:bg-[#BDCDCF]/15 text-[#003332] dark:text-[#BDCDCF] border border-white/50 flex items-center justify-center text-base sm:text-lg shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">
             🎖️
@@ -738,7 +747,7 @@
       </button>
 
       <!-- Menu 4: Tim Karakter -->
-      <button type="button" id="home-bento-karakter" onclick="openModal('modal-karakter')" class="bento-compact-card liquid-glare-card p-3 sm:px-4 sm:py-3 rounded-[18px] sm:rounded-2xl text-left flex items-center justify-between gap-2.5 cursor-pointer group active:scale-[0.97]">
+      <button type="button" id="home-bento-karakter" onclick="openModal('modal-karakter')" class="bento-compact-card liquid-glare-card w-full min-w-0 overflow-hidden p-3 sm:px-4 sm:py-3 rounded-[18px] sm:rounded-2xl text-left flex items-center justify-between gap-2.5 cursor-pointer group active:scale-[0.97]">
         <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
           <div class="bento-icon w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#003332]/15 dark:bg-[#BDCDCF]/15 text-[#003332] dark:text-[#BDCDCF] border border-white/50 flex items-center justify-center text-base sm:text-lg shrink-0 transition-[transform,opacity,background-color,border-color] duration-300">
             🛡️
@@ -756,7 +765,7 @@
     <!-- ===================================================== -->
     <!-- 4. PANEL ABSENSI & MONITORING PIKET HARIAN (3D BENTO) -->
     <!-- ===================================================== -->
-    <div id="panel-monitoring-piket" class="glass-panel p-4 sm:p-5 space-y-3.5">
+    <div id="panel-monitoring-piket" class="glass-panel w-full min-w-0 p-4 sm:p-5 space-y-3.5">
       <!-- Definisi Filter & Gradien 3D SVG untuk Diagram Donat -->
       <svg class="w-0 h-0 absolute pointer-events-none" aria-hidden="true">
         <defs>
@@ -947,23 +956,43 @@
 
       </div>
 
-      <!-- FILTER SHIFT & GRID 2 KOLOM DAFTAR GURU HARI INI -->
-      <div class="space-y-2.5">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div id="piket-shift-tabbar" class="relative flex items-center gap-1 bg-white/35 dark:bg-slate-800/70 p-1 rounded-xl text-xs font-extrabold border border-white/55">
-            <button type="button" onclick="filterPiketShiftDisplay('all')" id="btn-filter-all" class="px-3 py-1 rounded-lg bg-emerald-800 text-white transition cursor-pointer">Semua Shift</button>
-            <button type="button" onclick="filterPiketShiftDisplay('pagi')" id="btn-filter-pagi" class="px-3 py-1 rounded-lg text-[#002423] dark:text-slate-300 hover:bg-white/40 transition cursor-pointer">Pagi</button>
-            <button type="button" onclick="filterPiketShiftDisplay('dhuhur')" id="btn-filter-dhuhur" class="px-3 py-1 rounded-lg text-[#002423] dark:text-slate-300 hover:bg-white/40 transition cursor-pointer">Dhuhur</button>
-            <button type="button" onclick="filterPiketShiftDisplay('ashar')" id="btn-filter-ashar" class="px-3 py-1 rounded-lg text-[#002423] dark:text-slate-300 hover:bg-white/40 transition cursor-pointer">Ashar</button>
+      <!-- FILTER SHIFT, PENCARIAN CEPAT & GRID 2 KOLOM DAFTAR GURU HARI INI -->
+      <div class="space-y-2.5 min-w-0">
+        <div class="flex flex-wrap items-center justify-between gap-2 min-w-0">
+          <div id="piket-shift-tabbar" class="relative flex items-center gap-1 max-w-full overflow-x-auto no-scrollbar bg-white/35 dark:bg-slate-800/70 p-1 rounded-xl text-xs font-extrabold border border-white/55">
+            <button type="button" onclick="filterPiketShiftDisplay('all')" id="btn-filter-all" class="px-2.5 sm:px-3 py-1 rounded-lg bg-emerald-800 text-white transition cursor-pointer whitespace-nowrap shrink-0">Semua Shift</button>
+            <button type="button" onclick="filterPiketShiftDisplay('pagi')" id="btn-filter-pagi" class="px-2.5 sm:px-3 py-1 rounded-lg text-[#002423] dark:text-slate-300 hover:bg-white/40 transition cursor-pointer whitespace-nowrap shrink-0">Pagi</button>
+            <button type="button" onclick="filterPiketShiftDisplay('dhuhur')" id="btn-filter-dhuhur" class="px-2.5 sm:px-3 py-1 rounded-lg text-[#002423] dark:text-slate-300 hover:bg-white/40 transition cursor-pointer whitespace-nowrap shrink-0">Dhuhur</button>
+            <button type="button" onclick="filterPiketShiftDisplay('ashar')" id="btn-filter-ashar" class="px-2.5 sm:px-3 py-1 rounded-lg text-[#002423] dark:text-slate-300 hover:bg-white/40 transition cursor-pointer whitespace-nowrap shrink-0">Ashar</button>
           </div>
-          <div id="piket-live-clock-pill" class="inline-flex flex-wrap items-center gap-1.5 text-[11px] font-bold text-[#002423] dark:text-[#BDCDCF] bg-white/45 dark:bg-white/10 px-3 py-1.5 rounded-xl border border-white/60 dark:border-white/15 tabular-nums">
+          <div id="piket-live-clock-pill" class="inline-flex flex-wrap items-center gap-1.5 max-w-full text-[11px] font-bold text-[#002423] dark:text-[#BDCDCF] bg-white/45 dark:bg-white/10 px-3 py-1.5 rounded-xl border border-white/60 dark:border-white/15 tabular-nums">
             <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0"></span>
             <span id="piket-live-clock-text">Memuat waktu WITA...</span>
             <span id="piket-live-clock-nextday" class="hidden px-2 py-0.5 rounded-md bg-[#003332] text-white text-[10px] font-extrabold tracking-tight"></span>
           </div>
         </div>
 
-        <div id="piket-guru-list-today" class="grid grid-cols-1 md:grid-cols-2 gap-2.5 max-h-80 overflow-y-auto pr-1">
+        <!-- PENCARIAN CEPAT GURU PIKET (INPUT STANDALONE TIDAK IKUT RE-RENDER) -->
+        <div class="relative w-full min-w-0">
+          <span class="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-[#003332]/60 dark:text-emerald-200/70 flex items-center justify-center">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input type="search" id="piket-quick-search-input" autocomplete="off" spellcheck="false"
+                 aria-label="Cari nama guru piket"
+                 placeholder="Cari nama guru piket (ketik 3 huruf)..."
+                 class="w-full h-10 sm:h-11 rounded-2xl pl-10 pr-9 text-sm font-medium bg-white/55 dark:bg-[#081C1B]/85 text-[#04211F] dark:text-emerald-50 placeholder:text-[#002423]/55 dark:placeholder:text-slate-400 border border-white/65 dark:border-white/15 focus:outline-none focus:ring-2 focus:ring-emerald-500/45 focus:border-emerald-500/60 transition-colors shadow-2xs [&::-webkit-search-cancel-button]:hidden" />
+          <button type="button" id="piket-quick-search-clear" aria-label="Bersihkan pencarian guru piket"
+                  class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-[#003332]/12 hover:bg-[#003332]/22 dark:bg-white/10 dark:hover:bg-white/20 text-[#003332] dark:text-slate-200 items-center justify-center cursor-pointer transition-colors">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div id="piket-guru-list-today" class="grid grid-cols-1 gap-2.5 md:grid-cols-2 md:gap-3 max-h-[430px] md:max-h-[340px] overflow-y-auto overflow-x-hidden overscroll-contain pr-0.5 md:pr-1 min-w-0">
           <p class="col-span-full text-[#002423]/70 dark:text-slate-400 py-6 text-xs text-center font-semibold">Menghubungkan ke jadwal piket...</p>
         </div>
       </div>
@@ -1202,7 +1231,7 @@
     <!-- ===================================================== -->
     <!-- 5. KARTU BESAR GABUNGAN: INSIGHT & PERSURATAN MADRASAH -->
     <!-- ===================================================== -->
-    <div id="panel-insight-persuratan" class="glass-panel rounded-[26px] p-4 sm:p-6 space-y-5">
+    <div id="panel-insight-persuratan" class="glass-panel w-full min-w-0 rounded-[26px] p-4 sm:p-6 space-y-5">
 
       <!-- HEADER ATAS: BADGE HERO-TONE ROUNDED-XL + SEGMENTED FILTER WAKTU -->
       <div class="space-y-3.5">
@@ -1398,7 +1427,7 @@
           </div>
         </div>
 
-        <div id="live-surat-list" class="glass-subbox p-3.5 overflow-x-auto">
+        <div id="live-surat-list" class="glass-subbox w-full max-w-full min-w-0 p-3.5 overflow-x-auto">
           <p class="text-[#002423]/75 dark:text-slate-400 py-2 text-xs font-semibold">Memuat pengajuan surat...</p>
         </div>
       </div>
